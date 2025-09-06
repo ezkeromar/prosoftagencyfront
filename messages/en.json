@@ -1,0 +1,25 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "HomePage": {
+    "title": "Welcome to Next.js",
+    "subtitle": "A modern web application with dark mode and multi-language support",
+    "description": "This project includes Tailwind CSS, shadcn/ui, Framer Motion, next-themes, and i18n support.",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "ThemeToggle": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "LanguageToggle": {
+    "selectLanguage": "Select Language",
+    "english": "English",
+    "french": "Français",
+    "spanish": "Español"
+  }
+}

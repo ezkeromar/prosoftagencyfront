@@ -1,0 +1,26 @@
+{
+  "Navigation": {
+    "home": "الرئيسية",
+    "about": "حول",
+    "contact": "اتصل بنا"
+  },
+  "HomePage": {
+    "title": "مرحباً بك في Next.js",
+    "subtitle": "تطبيق ويب حديث مع الوضع المظلم ودعم متعدد اللغات",
+    "description": "يتضمن هذا المشروع Tailwind CSS و shadcn/ui و Framer Motion و next-themes ودعم i18n.",
+    "getStarted": "ابدأ الآن",
+    "learnMore": "اعرف المزيد"
+  },
+  "ThemeToggle": {
+    "light": "فاتح",
+    "dark": "مظلم",
+    "system": "النظام"
+  },
+  "LanguageToggle": {
+    "selectLanguage": "اختر اللغة",
+    "english": "English",
+    "french": "Français",
+    "spanish": "Español",
+    "arabic": "العربية"
+  }
+}
