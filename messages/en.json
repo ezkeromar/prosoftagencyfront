@@ -1,15 +1,243 @@
 {
-  "Navigation": {
-    "home": "Home",
-    "about": "About",
-    "contact": "Contact"
+  "Header": {
+    "nav": {
+      "home": "Home",
+      "services": "Services",
+      "about": "About",
+      "portfolio": "Portfolio",
+      "contact": "Contact"
+    },
+    "cta": "Get Started"
   },
-  "HomePage": {
-    "title": "Welcome to Next.js",
-    "subtitle": "A modern web application with dark mode and multi-language support",
-    "description": "This project includes Tailwind CSS, shadcn/ui, Framer Motion, next-themes, and i18n support.",
-    "getStarted": "Get Started",
+  "Hero": {
+    "badge": "Leading Digital Agency",
+    "title": "Transform Your Business with Professional Software Solutions",
+    "subtitle": "We create powerful web and mobile applications that drive growth and deliver exceptional user experiences",
+    "description": "From custom web development to mobile apps and e-commerce solutions, we help businesses scale with cutting-edge technology.",
+    "cta": {
+      "primary": "Start Your Project",
+      "secondary": "Watch Demo"
+    },
+    "features": {
+      "trusted": "Trusted by 200+ clients",
+      "experience": "10+ years experience",
+      "support": "24/7 support"
+    }
+  },
+  "Services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive digital solutions tailored to your business needs",
+    "webDev": {
+      "title": "Web Development",
+      "description": "Custom websites and web applications built with modern technologies",
+      "features": [
+        "Responsive design for all devices",
+        "SEO-optimized architecture",
+        "Fast loading and performance"
+      ]
+    },
+    "mobileDev": {
+      "title": "Mobile Development",
+      "description": "Native and cross-platform mobile applications for iOS and Android",
+      "features": [
+        "React Native & Flutter",
+        "Native iOS & Android",
+        "Cross-platform solutions"
+      ]
+    },
+    "ecommerce": {
+      "title": "E-commerce Solutions",
+      "description": "Complete online stores with payment integration and inventory management",
+      "features": [
+        "Shopify & WooCommerce",
+        "Payment gateway integration",
+        "Inventory management"
+      ]
+    },
+    "seo": {
+      "title": "SEO & Digital Marketing",
+      "description": "Boost your online presence with our SEO and digital marketing services",
+      "features": [
+        "Search engine optimization",
+        "Content marketing strategy",
+        "Social media management"
+      ]
+    },
+    "design": {
+      "title": "UI/UX Design",
+      "description": "Beautiful and intuitive designs that enhance user experience",
+      "features": [
+        "User experience research",
+        "Interface design",
+        "Prototyping & testing"
+      ]
+    },
+    "aiDev": {
+      "title": "AI Development & Integration",
+      "description": "Transform your business with custom AI solutions and intelligent automation systems.",
+      "features": [
+        "Custom AI model development",
+        "Machine learning integration",
+        "AI-powered business solutions"
+      ]
+    },
+    "automation": {
+      "title": "Business Process Automation",
+      "description": "Streamline operations with intelligent automation and workflow optimization.",
+      "features": [
+        "Workflow automation systems",
+        "Process optimization consulting",
+        "Integration with existing tools"
+      ]
+    },
+    "saas": {
+      "title": "SaaS Development",
+      "description": "Build scalable Software-as-a-Service platforms with subscription management and multi-tenancy.",
+      "features": [
+        "Multi-tenant architecture",
+        "Subscription & billing systems",
+        "API-first development"
+      ]
+    },
+    "cloud": {
+      "title": "Cloud Solutions",
+      "description": "Scalable cloud infrastructure and deployment solutions for modern applications.",
+      "features": [
+        "AWS/Azure/GCP deployment",
+        "Auto-scaling infrastructure",
+        "DevOps & CI/CD pipelines"
+      ]
+    },
     "learnMore": "Learn More"
+  },
+  "About": {
+    "badge": "About ProSoft Agency",
+    "title": "Your Trusted Digital Partner",
+    "description": "At ProSoft Agency, we combine innovation with precision to create digital experiences that connect, convert, and grow your business. Our mission is to craft solutions that reflect your brand and deliver real-world results.",
+    "points": {
+      "innovation": "Cutting-edge technology and innovative solutions",
+      "quality": "High-quality code and rigorous testing processes",
+      "support": "Dedicated support and long-term partnerships"
+    },
+    "stats": {
+      "projects": "Successful Projects",
+      "satisfaction": "Client Satisfaction",
+      "experience": "Years Experience",
+      "countries": "Countries Served"
+    },
+    "cta": "Learn More About Us"
+  },
+  "Portfolio": {
+    "title": "Our Work",
+    "subtitle": "Showcasing our latest projects and success stories",
+    "projects": {
+      "ecommerce": {
+        "title": "E-commerce Platform",
+        "description": "A comprehensive online marketplace with advanced features",
+        "category": "E-commerce"
+      },
+      "mobile": {
+        "title": "Mobile Banking App",
+        "description": "Secure and user-friendly mobile banking solution",
+        "category": "Mobile App"
+      },
+      "saas": {
+        "title": "SaaS Dashboard",
+        "description": "Analytics dashboard for business intelligence",
+        "category": "SaaS Platform"
+      },
+      "corporate": {
+        "title": "Corporate Website",
+        "description": "Professional website for a leading consultancy firm",
+        "category": "Website"
+      }
+    },
+    "viewAll": "View All Projects"
+  },
+  "ServiceCTA": {
+    "title": "Ready to Get Started?",
+    "subtitle": "Let's discuss your project and explore how we can help transform your business with our expert services.",
+    "email": {
+      "title": "Email Us",
+      "description": "Send us a detailed message about your project",
+      "action": "Send Email"
+    },
+    "whatsapp": {
+      "title": "WhatsApp Chat",
+      "description": "Quick chat for immediate questions",
+      "action": "Start Chat"
+    },
+    "call": {
+      "title": "Book a Call",
+      "description": "Schedule a consultation with our experts",
+      "action": "Schedule Call"
+    }
+  },
+  "Contact": {
+    "title": "Get In Touch",
+    "subtitle": "Ready to start your project? Let's discuss how we can help you achieve your goals.",
+    "form": {
+      "title": "Send us a message",
+      "firstName": "First Name",
+      "firstNamePlaceholder": "Enter your first name",
+      "lastName": "Last Name",
+      "lastNamePlaceholder": "Enter your last name",
+      "email": "Email Address",
+      "emailPlaceholder": "Enter your email",
+      "company": "Company",
+      "companyPlaceholder": "Enter your company name",
+      "message": "Message",
+      "messagePlaceholder": "Tell us about your project...",
+      "submit": "Send Message"
+    },
+    "info": {
+      "email": {
+        "title": "Email Us"
+      },
+      "phone": {
+        "title": "Call Us"
+      },
+      "address": {
+        "title": "Visit Us",
+        "content": "London, United Kingdom"
+      },
+      "hours": {
+        "title": "Business Hours",
+        "content": "Mon - Fri: 9:00 AM - 6:00 PM GMT"
+      }
+    },
+    "cta": {
+      "title": "Need immediate assistance?",
+      "description": "Book a free consultation call with our experts",
+      "button": "Schedule Call"
+    }
+  },
+  "Footer": {
+    "description": "Professional software development agency specializing in web and mobile applications. We help businesses grow with innovative digital solutions.",
+    "quickLinks": {
+      "title": "Quick Links",
+      "services": "Services",
+      "about": "About",
+      "portfolio": "Portfolio",
+      "contact": "Contact"
+    },
+    "services": {
+      "title": "Services",
+      "webDev": "Web Development",
+      "mobileDev": "Mobile Development",
+      "ecommerce": "E-commerce",
+      "seo": "SEO & Marketing"
+    },
+    "contact": {
+      "title": "Contact Info",
+      "address": "London, United Kingdom"
+    },
+    "legal": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    },
+    "copyright": " 2024 ProSoft Agency. All rights reserved."
   },
   "ThemeToggle": {
     "light": "Light",
@@ -17,9 +245,939 @@
     "system": "System"
   },
   "LanguageToggle": {
-    "selectLanguage": "Select Language",
+    "selectLanguage": "Select language",
     "english": "English",
     "french": "Français",
-    "spanish": "Español"
+    "spanish": "Español",
+    "arabic": "العربية"
+  },
+  "EcommercePage": {
+    "meta": {
+      "title": "E-commerce Development Services | Online Store Development | ProSoft Agency",
+      "description": "Build powerful, scalable e-commerce platforms that drive sales and deliver exceptional shopping experiences. Custom e-commerce solutions and marketplace integrations.",
+      "keywords": "e-commerce development, online store, shopify development, woocommerce, magento, custom e-commerce, payment integration, shopping cart"
+    },
+    "title": "E-commerce Development",
+    "subtitle": "Build Powerful Online Stores That Drive Sales",
+    "description": "Transform your business idea into a profitable online store with custom, scalable e-commerce platforms, seamless payment integrations, and conversion-optimized user experiences.",
+    "sections": {
+      "features": {
+        "title": "E-commerce Solutions We Offer",
+        "description": "Comprehensive e-commerce development services to build, optimize, and scale your online business."
+      },
+      "platforms": {
+        "title": "E-commerce Platforms We Work With",
+        "description": "We specialize in leading e-commerce platforms to create the perfect solution for your business needs."
+      },
+      "benefits": {
+        "title": "Why Choose Our E-commerce Services",
+        "description": "Drive more sales and grow your online business with our proven e-commerce solutions."
+      },
+      "featuresSection": {
+        "title": "Comprehensive E-commerce Features",
+        "description": "Everything you need to build, launch, and scale a successful online business."
+      },
+      "benefitsSection": {
+        "title": "Transform Your Online Business",
+        "description": "Our e-commerce solutions are designed to maximize conversions, improve customer experience, and scale with your business growth."
+      },
+      "processSection": {
+        "title": "E-commerce Development Process",
+        "step1Title": "Business Analysis",
+        "step1Description": "Understanding your products, target market, and business goals",
+        "step2Title": "Platform Selection",
+        "step2Description": "Choosing the right e-commerce platform for your needs",
+        "step3Title": "Design & Development",
+        "step3Description": "Creating custom designs and building your online store",
+        "step4Title": "Integration & Testing",
+        "step4Description": "Payment gateways, shipping, and thorough testing",
+        "step5Title": "Launch & Optimization",
+        "step5Description": "Go live and continuously optimize performance"
+      },
+      "featuresData": {
+        "feature1Title": "Custom E-commerce Platforms",
+        "feature1Description": "Tailored online stores built with modern technologies for optimal performance and user experience.",
+        "feature2Title": "Payment Gateway Integration",
+        "feature2Description": "Secure payment processing with support for multiple payment methods and currencies.",
+        "feature3Title": "Mobile-First Design",
+        "feature3Description": "Responsive designs optimized for mobile commerce and cross-device shopping experiences.",
+        "feature4Title": "Analytics & Reporting",
+        "feature4Description": "Comprehensive analytics dashboards to track sales, customer behavior, and business metrics.",
+        "feature5Title": "Security & Compliance",
+        "feature5Description": "PCI DSS compliance and advanced security measures to protect customer data and transactions.",
+        "feature6Title": "Inventory Management",
+        "feature6Description": "Advanced inventory tracking, order management, and automated fulfillment systems."
+      },
+      "platformsData": {
+        "platform1Title": "Shopify Plus",
+        "platform1Description": "Enterprise-grade Shopify solutions for high-volume businesses",
+        "platform1Feature1": "Advanced customization",
+        "platform1Feature2": "Multi-store management",
+        "platform1Feature3": "B2B functionality",
+        "platform1Feature4": "Advanced analytics",
+        "platform2Title": "WooCommerce",
+        "platform2Description": "Flexible WordPress-based e-commerce solutions",
+        "platform2Feature1": "Custom plugins",
+        "platform2Feature2": "Payment gateways",
+        "platform2Feature3": "SEO optimization",
+        "platform2Feature4": "Content integration",
+        "platform3Title": "Magento Commerce",
+        "platform3Description": "Robust enterprise e-commerce platform for complex requirements",
+        "platform3Feature1": "Multi-site management",
+        "platform3Feature2": "B2B features",
+        "platform3Feature3": "Advanced catalog",
+        "platform3Feature4": "Custom modules",
+        "platform4Title": "Custom Solutions",
+        "platform4Description": "Bespoke e-commerce platforms built from scratch",
+        "platform4Feature1": "Full customization",
+        "platform4Feature2": "Unique features",
+        "platform4Feature3": "Scalable architecture",
+        "platform4Feature4": "API integrations"
+      },
+      "benefitsData": {
+        "benefit1": "Increase online sales by up to 300%",
+        "benefit2": "Reduce cart abandonment rates",
+        "benefit3": "Improve customer retention and loyalty",
+        "benefit4": "Streamline order management processes",
+        "benefit5": "Expand to new markets and channels",
+        "benefit6": "Enhance mobile shopping experience"
+      },
+      "metricsData": {
+        "title": "E-commerce Success Metrics",
+        "conversionRate": "Conversion Rate Increase",
+        "mobileSales": "Mobile Sales Growth",
+        "pageSpeed": "Page Load Speed",
+        "satisfaction": "Customer Satisfaction"
+      }
+    }
+  },
+  "SEOPage": {
+    "meta": {
+      "title": "SEO Services & Digital Marketing | Search Engine Optimization | ProSoft Agency",
+      "description": "Dominate search results and drive organic growth with comprehensive SEO strategies. Technical SEO, content optimization, and local SEO services.",
+      "keywords": "SEO services, search engine optimization, digital marketing, keyword research, technical SEO, local SEO, content optimization"
+    },
+    "title": "SEO & Digital Marketing Services",
+    "subtitle": "Dominate Search Results & Drive Organic Growth",
+    "description": "Boost your website's search rankings and drive organic traffic with comprehensive SEO strategies and data-driven digital marketing that delivers measurable results.",
+    "sections": {
+      "services": {
+        "title": "Our SEO Services",
+        "description": "Comprehensive SEO strategies designed to improve your search rankings and drive qualified traffic."
+      },
+      "seoTypes": {
+        "title": "Types of SEO We Specialize In",
+        "description": "From technical optimization to content strategy, we cover all aspects of modern SEO."
+      },
+      "benefits": {
+        "title": "Benefits of Our SEO Services",
+        "description": "Experience measurable growth in organic traffic, leads, and revenue with our proven SEO strategies."
+      },
+      "servicesData": {
+        "service1Title": "Technical SEO Audit",
+        "service1Description": "Comprehensive analysis of your website's technical foundation to identify and fix SEO issues.",
+        "service2Title": "Keyword Research & Strategy",
+        "service2Description": "In-depth keyword analysis to target high-value search terms that drive qualified traffic.",
+        "service3Title": "Content Optimization",
+        "service3Description": "Strategic content creation and optimization to improve search rankings and user engagement.",
+        "service4Title": "Local SEO",
+        "service4Description": "Optimize your online presence for local searches and Google My Business listings.",
+        "service5Title": "Analytics & Reporting",
+        "service5Description": "Detailed performance tracking and monthly reports showing your SEO progress and ROI.",
+        "service6Title": "Page Speed Optimization",
+        "service6Description": "Improve website loading times to enhance user experience and search rankings."
+      },
+      "seoTypesData": {
+        "type1Title": "On-Page SEO",
+        "type1Description": "Optimize individual pages for better search engine visibility",
+        "type1Benefit1": "Title tag optimization",
+        "type1Benefit2": "Meta descriptions",
+        "type1Benefit3": "Header structure",
+        "type1Benefit4": "Internal linking",
+        "type2Title": "Off-Page SEO",
+        "type2Description": "Build authority through external signals and link building",
+        "type2Benefit1": "Quality backlinks",
+        "type2Benefit2": "Brand mentions",
+        "type2Benefit3": "Social signals",
+        "type2Benefit4": "Directory listings",
+        "type3Title": "Technical SEO",
+        "type3Description": "Improve website infrastructure for better crawling and indexing",
+        "type3Benefit1": "Site speed optimization",
+        "type3Benefit2": "Mobile responsiveness",
+        "type3Benefit3": "Schema markup",
+        "type3Benefit4": "XML sitemaps",
+        "type4Title": "Content SEO",
+        "type4Description": "Create and optimize content that ranks and converts",
+        "type4Benefit1": "Keyword optimization",
+        "type4Benefit2": "Content strategy",
+        "type4Benefit3": "Blog optimization",
+        "type4Benefit4": "FAQ sections"
+      },
+      "benefitsData": {
+        "benefit1": "Increase organic traffic by 200-500%",
+        "benefit2": "Improve search engine rankings",
+        "benefit3": "Enhance brand visibility and credibility",
+        "benefit4": "Generate high-quality leads",
+        "benefit5": "Reduce customer acquisition costs",
+        "benefit6": "Build long-term sustainable growth"
+      },
+      "features": {
+        "title": "Comprehensive SEO Solutions",
+        "description": "Advanced SEO strategies designed to improve your search rankings, drive organic traffic, and increase conversions."
+      },
+      "process": {
+        "title": "Our SEO Process"
+      },
+      "seoResults": {
+        "title": "SEO Results Achieved",
+        "organicTraffic": "Organic Traffic Increase",
+        "keywordRankings": "Keyword Rankings",
+        "pageSpeed": "Page Load Speed",
+        "conversionRate": "Conversion Rate"
+      },
+      "processData": {
+        "step1Title": "SEO Audit & Analysis",
+        "step1Description": "Comprehensive analysis of your website's current SEO performance and competitor research",
+        "step2Title": "Keyword Research",
+        "step2Description": "Identify the best keywords to target your ideal audience and drive qualified traffic",
+        "step3Title": "Technical Optimization",
+        "step3Description": "Fix technical issues and optimize website structure for search engines",
+        "step4Title": "Content Optimization",
+        "step4Description": "Create and optimize content for target keywords and user intent",
+        "step5Title": "Monitoring & Optimization",
+        "step5Description": "Continuous performance monitoring and optimization for better results"
+      }
+    }
+  },
+  "WebDevPage": {
+    "meta": {
+      "title": "Professional Web Development Services | ProSoft Agency",
+      "description": "Transform your business with custom web applications, responsive websites, and modern web solutions. Expert developers using React, Next.js, and cutting-edge technologies.",
+      "keywords": "web development, custom websites, React development, Next.js, responsive design, web applications, frontend development, backend development"
+    },
+    "title": "Professional Web Development Services",
+    "subtitle": "Transform Your Business with Modern Web Solutions",
+    "description": "Create powerful, scalable web applications that drive results. From custom websites to complex web platforms, we deliver solutions that grow with your business.",
+    "sections": {
+      "features": {
+        "title": "Comprehensive Web Development Solutions",
+        "description": "From concept to deployment, we provide end-to-end web development services that combine technical excellence with user-centered design principles."
+      },
+      "featuresData": {
+        "feature1Title": "Custom Web Applications",
+        "feature1Description": "Tailored solutions built with modern frameworks like React, Next.js, and Vue.js for optimal performance and user experience.",
+        "feature2Title": "Responsive Design",
+        "feature2Description": "Mobile-first approach ensuring your website looks perfect and functions flawlessly across all devices and screen sizes.",
+        "feature3Title": "Performance Optimization",
+        "feature3Description": "Lightning-fast loading times with advanced optimization techniques, CDN integration, and efficient code architecture.",
+        "feature4Title": "Security & Reliability",
+        "feature4Description": "Enterprise-grade security measures, SSL certificates, and robust infrastructure to protect your business and users.",
+        "feature5Title": "SEO Optimization",
+        "feature5Description": "Built-in SEO best practices to improve your search engine rankings and drive more organic traffic to your website.",
+        "feature6Title": "Modern UI/UX",
+        "feature6Description": "Beautiful, intuitive interfaces designed to engage users and convert visitors into customers with proven design principles."
+      },
+      "benefits": {
+        "title": "Why Choose Professional Web Development?",
+        "description": "Modern web development is essential for business success. A well-designed website serves as your digital storefront, operating 24/7 to attract customers and drive growth."
+      },
+      "benefitsData": {
+        "benefit1": "Increased online presence and brand visibility",
+        "benefit2": "Higher conversion rates and customer engagement",
+        "benefit3": "Improved user experience across all devices",
+        "benefit4": "Better search engine rankings and organic traffic",
+        "benefit5": "Scalable architecture for future growth",
+        "benefit6": "24/7 monitoring and maintenance support"
+      },
+      "process": {
+        "title": "Web Development Process"
+      },
+      "processData": {
+        "step1Title": "Discovery & Planning",
+        "step1Description": "Understand your business goals, target audience, and technical requirements",
+        "step2Title": "Design & Prototyping",
+        "step2Description": "Create wireframes, mockups, and interactive prototypes",
+        "step3Title": "Development & Testing",
+        "step3Description": "Build your website with rigorous testing across browsers and devices",
+        "step4Title": "Launch & Optimization",
+        "step4Description": "Deploy your site and implement ongoing performance optimizations"
+      }
+    }
+  },
+  "DesignPage": {
+    "meta": {
+      "title": "UI/UX Design Services | User Experience Design | ProSoft Agency",
+      "description": "Create stunning digital experiences with user-centered design. UI/UX design, mobile app design, web design, and complete brand identity systems.",
+      "keywords": "UI design, UX design, mobile app design, web design, brand identity, prototyping, design systems"
+    },
+    "title": "Design & Brand Identity Services",
+    "subtitle": "Create Stunning, User-Centered Digital Experiences",
+    "description": "Design captivating and intuitive digital experiences that engage users and achieve your business goals through strategic UI/UX design and comprehensive brand identity.",
+    "sections": {
+      "services": {
+        "title": "Design Services We Offer",
+        "description": "Comprehensive design solutions from concept to implementation, creating experiences that users love."
+      },
+      "designTypes": {
+        "title": "Types of Design We Specialize In",
+        "description": "From mobile apps to web platforms, we create designs that work beautifully across all devices."
+      },
+      "benefits": {
+        "title": "Benefits of Our Design Services",
+        "description": "Discover how exceptional design can transform your business and create lasting connections with your customers."
+      },
+      "servicesData": {
+        "service1Title": "UI/UX Design",
+        "service1Description": "Intuitive user interfaces and optimized user experiences that maximize engagement and conversion.",
+        "service2Title": "Mobile App Design",
+        "service2Description": "Native and cross-platform mobile applications with modern designs and seamless user experiences.",
+        "service3Title": "Responsive Web Design",
+        "service3Description": "Adaptive websites that provide optimal experience across all devices and screen sizes.",
+        "service4Title": "Brand Identity",
+        "service4Description": "Cohesive visual identities that reflect your brand values and stand out from the competition.",
+        "service5Title": "Interactive Prototyping",
+        "service5Description": "High-fidelity prototypes to test and validate concepts before final development.",
+        "service6Title": "Design Systems",
+        "service6Description": "Reusable component libraries to ensure consistency and accelerate development."
+      },
+      "featuresData": {
+        "feature1Title": "User-Centered UI/UX Design",
+        "feature1Description": "Create intuitive interfaces and optimized user experiences that maximize engagement and conversions.",
+        "feature2Title": "Complete Brand Identity",
+        "feature2Description": "Develop cohesive visual identity that reflects your values and differentiates you from competitors.",
+        "feature3Title": "Multi-Platform Responsive Design",
+        "feature3Description": "Adaptive designs that provide optimal experience across all devices and screen sizes.",
+        "feature4Title": "Advanced Interactive Prototyping",
+        "feature4Description": "High-fidelity prototypes to test and validate concepts before final development.",
+        "feature5Title": "Scalable Design Systems",
+        "feature5Description": "Reusable component libraries to ensure consistency and accelerate development.",
+        "feature6Title": "User Research & Testing",
+        "feature6Description": "Concept validation through comprehensive user testing and behavioral research."
+      },
+      "designTypesData": {
+        "type1Title": "UI Design (User Interface)",
+        "type1Description": "Create visually appealing and functional interfaces",
+        "type1Benefit1": "Modern interface components",
+        "type1Benefit2": "Clear visual hierarchy",
+        "type1Benefit3": "Optimized accessibility",
+        "type1Benefit4": "Consistent interactions",
+        "type2Title": "UX Design (User Experience)",
+        "type2Description": "Optimize user journeys for seamless experiences",
+        "type2Benefit1": "In-depth user research",
+        "type2Benefit2": "Information architecture",
+        "type2Benefit3": "Usability testing",
+        "type2Benefit4": "Conversion optimization",
+        "type3Title": "Brand Design",
+        "type3Description": "Develop strong and memorable visual identity",
+        "type3Benefit1": "Logo and visual identity",
+        "type3Benefit2": "Cohesive color palette",
+        "type3Benefit3": "Custom typography",
+        "type3Benefit4": "Brand guidelines",
+        "type4Title": "Illustration Design",
+        "type4Description": "Create unique visuals that tell your story",
+        "type4Benefit1": "Custom illustrations",
+        "type4Benefit2": "Bespoke iconography",
+        "type4Benefit3": "Engaging infographics",
+        "type4Benefit4": "Cohesive visual assets"
+      },
+      "benefitsData": {
+        "benefit1": "Increase user engagement by 300%",
+        "benefit2": "Improve conversion rates by 250%",
+        "benefit3": "Strengthen brand recognition",
+        "benefit4": "Reduce development costs",
+        "benefit5": "Accelerate time-to-market",
+        "benefit6": "Create memorable experiences"
+      },
+      "features": {
+        "title": "Comprehensive Design Solutions",
+        "description": "User-centered design approaches that combine modern aesthetics with optimal functionality to create exceptional experiences."
+      },
+      "process": {
+        "title": "Our Design Process"
+      },
+      "designResults": {
+        "title": "Design Impact Metrics",
+        "userEngagement": "User Engagement",
+        "conversionRate": "Conversion Rate",
+        "userSatisfaction": "User Satisfaction",
+        "brandRecognition": "Brand Recognition"
+      },
+      "processData": {
+        "step1Title": "Research & Discovery",
+        "step1Description": "In-depth analysis of user needs, market research, and design objective definition",
+        "step2Title": "Concept & Wireframing",
+        "step2Description": "Creating wireframes and mockups to structure the optimal user experience",
+        "step3Title": "Visual Design",
+        "step3Description": "Developing visual identity, color choices, typography, and interface creation",
+        "step4Title": "Interactive Prototyping",
+        "step4Description": "Creating interactive prototypes to test and validate design concepts",
+        "step5Title": "Testing & Optimization",
+        "step5Description": "User testing, feedback collection, and continuous design optimization"
+      }
+    }
+  },
+  "CloudPage": {
+    "meta": {
+      "title": "Cloud Services & Infrastructure | Cloud Migration | ProSoft Agency",
+      "description": "Transform your business with scalable, secure cloud solutions. Cloud migration, infrastructure as code, and multi-cloud expertise.",
+      "keywords": "cloud services, cloud migration, AWS, Microsoft Azure, Google Cloud, infrastructure as code, DevOps, cloud architecture"
+    },
+    "title": "Cloud Services & Infrastructure",
+    "subtitle": "Transform Your Business with Scalable, Secure Cloud Solutions",
+    "description": "Migrate to the cloud with confidence using our specialized migration and infrastructure services. Optimize performance, reduce costs, and improve scalability.",
+    "sections": {
+      "services": {
+        "title": "Cloud Solutions We Provide",
+        "description": "End-to-end cloud services from strategy and migration to ongoing optimization and management."
+      },
+      "platforms": {
+        "title": "Cloud Platforms We Work With",
+        "description": "Multi-cloud expertise across leading platforms to find the best fit for your business needs."
+      },
+      "benefits": {
+        "title": "Benefits of Cloud Migration",
+        "description": "Experience improved performance, reduced costs, and enhanced scalability with our cloud solutions."
+      },
+      "cloudResults": {
+        "title": "Cloud Transformation Results",
+        "costReduction": "Cost Reduction - 50%",
+        "deploymentSpeed": "Deployment Speed - 10x Faster",
+        "uptime": "Uptime - 99.9%",
+        "scalability": "Scalability - Unlimited",
+        "Faster": "Faster",
+        "Unlimited": "Unlimited"
+      },
+      "cloudServicesSection": {
+        "title": "Complete Cloud Solutions",
+        "description": "From strategy to implementation, we provide end-to-end cloud services that modernize your infrastructure and accelerate your digital transformation."
+      },
+      "servicesData": {
+        "service1Title": "Cloud Migration",
+        "service1Description": "Seamless migration of your applications and data to modern cloud platforms.",
+        "service2Title": "Infrastructure as Code",
+        "service2Description": "Automated infrastructure provisioning and management using modern DevOps practices.",
+        "service3Title": "Database Solutions",
+        "service3Description": "Scalable database architectures optimized for performance and reliability.",
+        "service4Title": "Security & Compliance",
+        "service4Description": "Enterprise-grade security measures and compliance with industry standards.",
+        "service5Title": "Monitoring & Analytics",
+        "service5Description": "Comprehensive monitoring, logging, and analytics for optimal performance.",
+        "service6Title": "Performance Optimization",
+        "service6Description": "Optimize cloud resources for maximum performance and cost efficiency."
+      },
+      "platformsData": {
+        "platform1Title": "Amazon Web Services (AWS)",
+        "platform1Description": "Comprehensive cloud services with global infrastructure",
+        "platform1Benefit1": "EC2 & Lambda",
+        "platform1Benefit2": "S3 & RDS",
+        "platform1Benefit3": "CloudFormation",
+        "platform1Benefit4": "Auto Scaling",
+        "platform2Title": "Microsoft Azure",
+        "platform2Description": "Enterprise-focused cloud platform with hybrid capabilities",
+        "platform2Benefit1": "Azure Functions",
+        "platform2Benefit2": "Cosmos DB",
+        "platform2Benefit3": "Active Directory",
+        "platform2Benefit4": "DevOps Services",
+        "platform3Title": "Google Cloud Platform",
+        "platform3Description": "AI/ML focused cloud services with advanced analytics",
+        "platform3Benefit1": "Compute Engine",
+        "platform3Benefit2": "BigQuery",
+        "platform3Benefit3": "Kubernetes Engine",
+        "platform3Benefit4": "AI/ML APIs",
+        "platform4Title": "Multi-Cloud Solutions",
+        "platform4Description": "Hybrid and multi-cloud architectures for maximum flexibility",
+        "platform4Benefit1": "Vendor independence",
+        "platform4Benefit2": "Risk mitigation",
+        "platform4Benefit3": "Best-of-breed",
+        "platform4Benefit4": "Global reach"
+      },
+      "cloudBenefitsData": {
+        "benefit1": "Reduce infrastructure costs by 40-60%",
+        "benefit2": "Improve scalability and flexibility",
+        "benefit3": "Enhance security and compliance",
+        "benefit4": "Increase deployment speed by 10x",
+        "benefit5": "Enable global reach and availability",
+        "benefit6": "Simplify maintenance and updates"
+      },
+      "features": {
+        "title": "Complete Cloud Solutions",
+        "description": "From strategy to implementation, we provide end-to-end cloud services that modernize your infrastructure and accelerate your digital transformation."
+      },
+      "process": {
+        "title": "Cloud Migration Process"
+      },
+      "processData": {
+        "step1Title": "Assessment & Planning",
+        "step1Description": "Evaluate current infrastructure and create migration strategy",
+        "step2Title": "Architecture Design",
+        "step2Description": "Design scalable cloud architecture for your needs",
+        "step3Title": "Migration Execution",
+        "step3Description": "Migrate applications and data with minimal downtime",
+        "step4Title": "Testing & Validation",
+        "step4Description": "Comprehensive testing to ensure everything works perfectly",
+        "step5Title": "Optimization & Monitoring",
+        "step5Description": "Ongoing optimization and monitoring for peak performance"
+      }
+    }
+  },
+  "AIPage": {
+    "meta": {
+      "title": "AI Development & Integration Services | Machine Learning | ProSoft Agency",
+      "description": "Transform your business with custom AI solutions, machine learning integration, and intelligent automation. Expert AI developers building scalable AI-powered applications.",
+      "keywords": "AI development, machine learning, artificial intelligence, AI integration, custom AI solutions, ML models, AI automation, intelligent systems"
+    },
+    "title": "AI Development & Integration",
+    "subtitle": "Transform Your Business with Custom AI Solutions",
+    "description": "Harness the power of artificial intelligence and machine learning to automate processes, gain valuable insights, and create intelligent user experiences that drive business growth.",
+    "sections": {
+      "capabilities": {
+        "title": "AI Capabilities We Develop",
+        "description": "Custom AI solutions tailored to your business needs, from machine learning models to intelligent automation."
+      },
+      "applications": {
+        "title": "AI Applications Across Industries",
+        "description": "Transforming businesses across sectors with intelligent solutions that drive efficiency and innovation."
+      },
+      "technologies": {
+        "title": "AI Technologies We Use",
+        "description": "Leveraging cutting-edge AI frameworks and platforms to build robust, scalable intelligent systems."
+      }
+    }
+  },
+  "AutomationPage": {
+    "title": "Business Process Automation",
+    "subtitle": "Automate. Optimize. Accelerate",
+    "description": "Transform your business operations with intelligent automation solutions that eliminate manual tasks, reduce costs, and boost productivity. Let technology handle the routine while your team focuses on growth.",
+    "sections": {
+      "features": {
+        "title": "Comprehensive Automation Solutions",
+        "description": "From simple task automation to complex business process optimization, we design and implement solutions that transform how your business operates"
+      },
+      "processTypes": {
+        "title": "Automation Across Business Functions",
+        "description": "We automate critical business processes across departments, delivering measurable improvements in efficiency and accuracy."
+      },
+      "benefits": {
+        "title": "Why Choose Our Automation Services",
+        "description": "Experience the transformative power of intelligent automation with measurable results and ROI."
+      },
+      "technologies": {
+        "title": "Automation Technologies We Use",
+        "description": "We leverage cutting-edge automation platforms and tools to deliver robust, scalable solutions."
+      },
+      "roi": {
+        "title": "The ROI of Business Automation",
+        "description": "Business process automation isn't just about efficiency—it's about transformation. Companies that embrace automation see dramatic improvements in productivity, accuracy, and employee satisfaction while reducing operational costs."
+      },
+      "implementation": {
+        "title": "Automation Implementation Process",
+        "description": "Our proven methodology ensures successful automation deployment with minimal disruption to your operations.",
+        "step1Title": "Process Assessment",
+        "step1Description": "Analyze current workflows and identify automation opportunities",
+        "step2Title": "Solution Design",
+        "step2Description": "Design custom automation workflows and integration points",
+        "step3Title": "Development & Testing",
+        "step3Description": "Build and rigorously test automation solutions",
+        "step4Title": "Deployment & Training",
+        "step4Description": "Deploy solutions and train your team",
+        "step5Title": "Monitoring & Optimization",
+        "step5Description": "Continuous monitoring and performance optimization"
+      },
+      "featuresData": {
+        "feature1Title": "Custom Workflow Automation",
+        "feature1Description": "Design and implement automated workflows that eliminate repetitive tasks and streamline your business processes from end to end.",
+        "feature2Title": "Robotic Process Automation (RPA)",
+        "feature2Description": "Deploy software robots to handle routine tasks like data entry, report generation, and system integrations with 99.9% accuracy.",
+        "feature3Title": "System Integration & APIs",
+        "feature3Description": "Connect disparate systems and applications to create seamless data flow and eliminate manual data transfer between platforms.",
+        "feature4Title": "Process Analytics & Optimization",
+        "feature4Description": "Monitor, analyze, and continuously optimize your automated processes with real-time dashboards and performance metrics.",
+        "feature5Title": "Scheduling & Task Management",
+        "feature5Description": "Automated scheduling systems that manage resources, appointments, and task assignments based on predefined rules and priorities.",
+        "feature6Title": "Decision Automation",
+        "feature6Description": "Implement intelligent decision-making systems that use business rules and AI to make consistent, accurate decisions at scale."
+      },
+      "processTypesData": {
+        "process1Title": "Customer Onboarding",
+        "process1Description": "Automated customer registration and setup",
+        "process1Benefit1": "Faster onboarding",
+        "process1Benefit2": "Reduced errors",
+        "process1Benefit3": "Better experience",
+        "process1Benefit4": "Compliance tracking",
+        "process2Title": "Invoice Processing",
+        "process2Description": "End-to-end invoice automation",
+        "process2Benefit1": "Automatic data extraction",
+        "process2Benefit2": "Approval workflows",
+        "process2Benefit3": "Payment processing",
+        "process2Benefit4": "Audit trails",
+        "process3Title": "HR & Payroll",
+        "process3Description": "Human resources process automation",
+        "process3Benefit1": "Employee onboarding",
+        "process3Benefit2": "Leave management",
+        "process3Benefit3": "Payroll processing",
+        "process3Benefit4": "Performance tracking",
+        "process4Title": "Inventory Management",
+        "process4Description": "Automated stock and supply chain processes",
+        "process4Benefit1": "Stock monitoring",
+        "process4Benefit2": "Automatic reordering",
+        "process4Benefit3": "Supplier management",
+        "process4Benefit4": "Cost optimization"
+      },
+      "benefitsData": {
+        "benefit1": "Reduce operational costs by up to 60% through process automation",
+        "benefit2": "Eliminate human errors and improve accuracy to 99.9%",
+        "benefit3": "Free up employees to focus on strategic, high-value activities",
+        "benefit4": "Achieve 24/7 operations with automated systems that never sleep",
+        "benefit5": "Improve compliance with consistent, auditable processes",
+        "benefit6": "Scale operations without proportional increase in workforce"
+      }
+    }
+  },
+  "MobilePage": {
+    "meta": {
+      "title": "Mobile App Development Services | iOS & Android | ProSoft Agency",
+      "description": "Build powerful native and cross-platform mobile apps for iOS and Android. Expert mobile app developers create user-friendly applications that boost engagement and drive business growth.",
+      "keywords": "mobile app development, iOS development, Android development, React Native, Flutter, native apps, cross-platform development, mobile applications"
+    },
+    "title": "Mobile App Development",
+    "subtitle": "Build Mobile Apps Users Love",
+    "description": "Create powerful, user-friendly mobile applications for iOS and Android that engage customers, drive business growth, and deliver exceptional experiences across all devices.",
+    "sections": {
+      "features": {
+        "title": "Comprehensive Mobile Development Solutions",
+        "description": "From concept to app store launch, we provide end-to-end mobile development services that combine technical excellence with user-centered design principles."
+      },
+      "featuresData": {
+        "feature1Title": "Native iOS & Android Development",
+        "feature1Description": "Platform-specific apps built with Swift and Kotlin for optimal performance, native UI components, and full access to device features.",
+        "feature2Title": "Cross-Platform Solutions",
+        "feature2Description": "Cost-effective development using React Native and Flutter to create apps that run seamlessly on both iOS and Android platforms.",
+        "feature3Title": "Performance Optimization",
+        "feature3Description": "Lightning-fast apps with optimized code, efficient memory management, and smooth animations for exceptional user experiences.",
+        "feature4Title": "Security & Data Protection",
+        "feature4Description": "Enterprise-grade security with data encryption, secure authentication, and compliance with privacy regulations like GDPR.",
+        "feature5Title": "User Experience Design",
+        "feature5Description": "Intuitive interfaces that follow platform-specific design guidelines to ensure familiar and engaging user experiences.",
+        "feature6Title": "App Store Optimization",
+        "feature6Description": "Complete app store submission process and ongoing ASO strategies to maximize visibility and downloads."
+      },
+      "appTypes": {
+        "title": "Mobile Apps for Every Industry",
+        "description": "We develop mobile applications across various industries, each tailored to specific business needs and user requirements."
+      },
+      "appTypesData": {
+        "type1Title": "E-commerce Apps",
+        "type1Description": "Shopping apps with payment integration",
+        "type1Feature1": "Product catalogs",
+        "type1Feature2": "Secure payments",
+        "type1Feature3": "Order tracking",
+        "type1Feature4": "Push notifications",
+        "type2Title": "Social & Communication",
+        "type2Description": "Social networking and messaging apps",
+        "type2Feature1": "Real-time messaging",
+        "type2Feature2": "Social feeds",
+        "type2Feature3": "Media sharing",
+        "type2Feature4": "User profiles",
+        "type3Title": "Business & Productivity",
+        "type3Description": "Enterprise and productivity solutions",
+        "type3Feature1": "Task management",
+        "type3Feature2": "Team collaboration",
+        "type3Feature3": "Document sharing",
+        "type3Feature4": "Analytics",
+        "type4Title": "Health & Fitness",
+        "type4Description": "Wellness and healthcare apps",
+        "type4Feature1": "Activity tracking",
+        "type4Feature2": "Health monitoring",
+        "type4Feature3": "Appointment booking",
+        "type4Feature4": "Telemedicine"
+      },
+      "benefits": {
+        "title": "Why Invest in Mobile App Development?",
+        "description": "Mobile apps are essential for modern businesses. With over 6 billion smartphone users worldwide, mobile applications provide direct access to your customers and create new revenue opportunities."
+      },
+      "benefitsData": {
+        "benefit1": "Reach millions of users through iOS App Store and Google Play",
+        "benefit2": "Increase customer engagement with push notifications and personalization",
+        "benefit3": "Generate revenue through in-app purchases and subscription models",
+        "benefit4": "Improve brand loyalty with always-available mobile experiences",
+        "benefit5": "Leverage device features like camera, GPS, and sensors for enhanced functionality",
+        "benefit6": "Expand globally with multi-language support and localization"
+      },
+      "process": {
+        "title": "Mobile Development Process"
+      },
+      "processData": {
+        "step1Title": "Strategy & Planning",
+        "step1Description": "Define app objectives, target audience, and technical requirements",
+        "step2Title": "UI/UX Design",
+        "step2Description": "Create wireframes, prototypes, and visual designs",
+        "step3Title": "Development & Testing",
+        "step3Description": "Build the app with rigorous testing across multiple devices",
+        "step4Title": "App Store Launch",
+        "step4Description": "Submit to app stores and implement marketing strategies",
+        "step5Title": "Maintenance & Updates",
+        "step5Description": "Ongoing support, updates, and feature enhancements"
+      }
+    }
+  },
+  "AIDevelopmentPage": {
+    "meta": {
+      "title": "AI Development & Integration Services | ProSoft Agency",
+      "description": "Transform your business with custom AI solutions, machine learning integration, and intelligent automation. Expert AI developers creating scalable AI-powered applications.",
+      "keywords": "AI development, machine learning, artificial intelligence, AI integration, custom AI solutions, ML models, AI automation, intelligent systems"
+    },
+    "hero": {
+      "badge": "AI Development & Integration",
+      "title": "Unlock the Power of Artificial Intelligence",
+      "description": "Transform your business operations with custom AI solutions that learn, adapt, and evolve. From machine learning models to intelligent automation, we build AI systems that drive measurable results and competitive advantage."
+    },
+    "features": {
+      "title": "Comprehensive AI Solutions for Modern Business",
+      "description": "We specialize in developing and integrating AI technologies that solve real business problems, from automating complex processes to generating actionable insights from your data."
+    },
+    "featuresData": {
+      "feature1Title": "Custom AI Model Development",
+      "feature1Description": "Build tailored machine learning models designed specifically for your business needs, from predictive analytics to natural language processing.",
+      "feature2Title": "AI-Powered Chatbots",
+      "feature2Description": "Intelligent conversational AI that understands context, learns from interactions, and provides 24/7 customer support with human-like responses.",
+      "feature3Title": "Computer Vision Solutions",
+      "feature3Description": "Advanced image and video analysis capabilities for quality control, security monitoring, medical imaging, and automated inspection systems.",
+      "feature4Title": "Data Analytics & Insights",
+      "feature4Description": "Transform raw data into actionable insights with advanced analytics, pattern recognition, and predictive modeling capabilities.",
+      "feature5Title": "Process Automation",
+      "feature5Description": "Intelligent automation that adapts and learns, reducing manual work while improving accuracy and efficiency across your operations.",
+      "feature6Title": "Recommendation Systems",
+      "feature6Description": "Personalized recommendation engines that increase engagement, boost sales, and improve user experience through intelligent content curation."
+    },
+    "useCases": {
+      "title": "AI Applications Across Industries",
+      "description": "Our AI solutions are transforming businesses across various sectors, delivering tangible value and competitive advantages."
+    },
+    "useCasesData": {
+      "ecommerce": {
+        "industry": "E-commerce",
+        "app1": "Product recommendations",
+        "app2": "Price optimization",
+        "app3": "Inventory management",
+        "app4": "Customer behavior analysis"
+      },
+      "healthcare": {
+        "industry": "Healthcare",
+        "app1": "Medical image analysis",
+        "app2": "Drug discovery",
+        "app3": "Patient monitoring",
+        "app4": "Diagnostic assistance"
+      },
+      "finance": {
+        "industry": "Finance",
+        "app1": "Fraud detection",
+        "app2": "Risk assessment",
+        "app3": "Algorithmic trading",
+        "app4": "Credit scoring"
+      },
+      "manufacturing": {
+        "industry": "Manufacturing",
+        "app1": "Quality control",
+        "app2": "Predictive maintenance",
+        "app3": "Supply chain optimization",
+        "app4": "Defect detection"
+      }
+    },
+    "benefits": {
+      "title": "Why Invest in AI Development?",
+      "description": "AI is no longer a luxury—it's a necessity for businesses that want to stay competitive. Our AI solutions deliver measurable ROI through increased efficiency, better decision-making, and enhanced customer experiences."
+    },
+    "benefitsData": {
+      "benefit1": "Reduce operational costs by up to 40% through intelligent automation",
+      "benefit2": "Increase decision-making speed with real-time AI insights",
+      "benefit3": "Improve customer satisfaction with personalized experiences",
+      "benefit4": "Scale operations without proportional increase in workforce",
+      "benefit5": "Gain competitive advantage through data-driven innovation",
+      "benefit6": "Future-proof your business with cutting-edge AI capabilities"
+    },
+    "process": {
+      "title": "Our AI Development Approach"
+    },
+    "processData": {
+      "step1Title": "AI Strategy & Assessment",
+      "step1Description": "Evaluate your data and identify high-impact AI opportunities",
+      "step2Title": "Data Preparation & Modeling",
+      "step2Description": "Clean, prepare, and engineer features for optimal model performance",
+      "step3Title": "Model Development & Training",
+      "step3Description": "Build, train, and validate AI models using cutting-edge techniques",
+      "step4Title": "Integration & Deployment",
+      "step4Description": "Seamlessly integrate AI into your existing systems and workflows",
+      "step5Title": "Monitoring & Optimization",
+      "step5Description": "Continuous monitoring and improvement for sustained performance"
+    },
+    "technologies": ["TensorFlow", "PyTorch", "OpenAI GPT", "Hugging Face", "Scikit-learn", "Keras", "LangChain", "Vector Databases", "MLOps", "Computer Vision", "NLP", "Deep Learning"]
+  },
+  "SaaSDevelopmentPage": {
+    "meta": {
+      "title": "SaaS Development Services | ProSoft Agency",
+      "description": "Build scalable Software-as-a-Service platforms with subscription management, multi-tenancy, and enterprise features. Expert SaaS developers for profitable software businesses.",
+      "keywords": "SaaS development, software as a service, subscription management, multi-tenant applications, cloud software, SaaS platform development"
+    },
+    "hero": {
+      "badge": "SaaS Development Services",
+      "title": "Build Profitable SaaS Platforms That Scale",
+      "description": "Transform your software idea into a thriving SaaS business. We build scalable, multi-tenant platforms with subscription management, enterprise security, and the infrastructure needed to serve thousands of customers globally."
+    },
+    "features": {
+      "title": "Complete SaaS Development Solutions",
+      "description": "From MVP to enterprise-scale SaaS platforms, we provide end-to-end development services that handle the complex technical challenges of building successful software businesses."
+    },
+    "featuresData": {
+      "feature1Title": "Multi-Tenant Architecture",
+      "feature1Description": "Scalable architecture that serves multiple customers from a single application instance while maintaining data isolation and security.",
+      "feature2Title": "User Management & Authentication",
+      "feature2Description": "Comprehensive user management system with role-based access control, SSO integration, and enterprise-grade security features.",
+      "feature3Title": "Subscription & Billing",
+      "feature3Description": "Automated subscription management with multiple pricing tiers, payment processing, invoicing, and revenue analytics.",
+      "feature4Title": "Cloud-Native Infrastructure",
+      "feature4Description": "Built for the cloud with auto-scaling, high availability, and global distribution to serve customers worldwide.",
+      "feature5Title": "Analytics & Reporting",
+      "feature5Description": "Built-in analytics dashboard with usage metrics, customer insights, and business intelligence for data-driven decisions.",
+      "feature6Title": "Enterprise Security",
+      "feature6Description": "SOC 2 compliant security with data encryption, audit logs, compliance reporting, and enterprise-grade protection."
+    },
+    "pricingModels": {
+      "title": "Flexible SaaS Business Models",
+      "description": "We implement the right pricing strategy for your SaaS platform, from freemium models to enterprise solutions that maximize revenue and growth."
+    },
+    "pricingModelsData": {
+      "freemium": {
+        "title": "Freemium Model",
+        "description": "Attract users with free tier, convert to paid plans",
+        "feature1": "Free tier with limitations",
+        "feature2": "Premium feature upgrades",
+        "feature3": "Usage-based conversion",
+        "feature4": "Viral growth potential"
+      },
+      "tiered": {
+        "title": "Tiered Subscription",
+        "description": "Multiple pricing tiers for different customer segments",
+        "feature1": "Basic, Pro, Enterprise tiers",
+        "feature2": "Feature differentiation",
+        "feature3": "Scalable pricing",
+        "feature4": "Clear upgrade path"
+      },
+      "usage": {
+        "title": "Usage-Based Pricing",
+        "description": "Pay-as-you-grow model based on actual usage",
+        "feature1": "Metered billing",
+        "feature2": "Automatic scaling",
+        "feature3": "Fair pricing model",
+        "feature4": "Predictable costs"
+      },
+      "enterprise": {
+        "title": "Enterprise Solutions",
+        "description": "Custom pricing for large organizations",
+        "feature1": "Custom contracts",
+        "feature2": "Volume discounts",
+        "feature3": "Dedicated support",
+        "feature4": "Advanced features"
+      }
+    },
+    "benefits": {
+      "title": "Why Choose SaaS for Your Software Business?",
+      "description": "SaaS offers the most scalable and profitable way to deliver software solutions. With recurring revenue, global reach, and continuous updates, SaaS platforms provide sustainable growth for your business."
+    },
+    "benefitsData": {
+      "benefit1": "Recurring revenue model for predictable income",
+      "benefit2": "Global reach with cloud-based delivery",
+      "benefit3": "Automatic updates and feature rollouts",
+      "benefit4": "Lower customer acquisition costs over time",
+      "benefit5": "Scalable infrastructure that grows with demand",
+      "benefit6": "Comprehensive customer analytics and insights",
+      "benefit7": "Reduced support overhead with self-service features",
+      "benefit8": "Enterprise-grade security and compliance",
+      "benefit9": "Multi-channel customer support integration",
+      "benefit10": "Ensure 99.9% uptime with cloud-native infrastructure"
+    },
+    "process": {
+      "title": "SaaS Development Roadmap"
+    },
+    "processData": {
+      "step1Title": "Market Research & Validation",
+      "step1Description": "Validate your SaaS idea with target market analysis",
+      "step2Title": "MVP Development",
+      "step2Description": "Build a minimum viable product to test core features",
+      "step3Title": "Subscription System",
+      "step3Description": "Implement billing, payments, and user management",
+      "step4Title": "Scale & Optimize",
+      "step4Description": "Add enterprise features and optimize for growth"
+    }
+  },
+  "ServicesPage": {
+    "meta": {
+      "title": "Professional Software Development Services | ProSoft Agency",
+      "description": "Comprehensive software development services including web development, mobile apps, cloud solutions, AI integration, and digital transformation. Expert team delivering scalable solutions.",
+      "keywords": "software development, web development, mobile apps, cloud services, AI development, digital transformation, custom software, enterprise solutions"
+    },
+    "badge": "Our Services",
+    "title": "Professional Software Development Services",
+    "subtitle": "Transform your business with our comprehensive suite of development services. From web and mobile applications to AI integration and cloud solutions, we deliver scalable, secure, and innovative software solutions.",
+    "highlights": "Expert Team, Proven Track Record, Scalable Solutions, 24/7 Support, Agile Development",
+    "learnMore": "Learn More",
+    "sections": {
+      "services": {
+        "title": "Our Complete Service Portfolio",
+        "description": "Explore our full range of professional development services designed to accelerate your digital transformation and business growth."
+      },
+      "servicesData": {
+        "web-development": {
+          "title": "Web Development",
+          "description": "Custom web applications and websites built with modern technologies for optimal performance and user experience.",
+          "features": "React & Next.js, Responsive Design, SEO Optimized, Performance Focused"
+        },
+        "mobile-development": {
+          "title": "Mobile Development",
+          "description": "Native and cross-platform mobile applications for iOS and Android with seamless user experiences.",
+          "features": "iOS & Android, Cross-Platform, Native Performance, App Store Optimization"
+        },
+        "ecommerce-development": {
+          "title": "E-commerce Development",
+          "description": "Complete e-commerce solutions with secure payment processing and inventory management systems.",
+          "features": "Payment Integration, Inventory Management, Multi-vendor Support, Analytics Dashboard"
+        },
+        "cloud-services": {
+          "title": "Cloud Services",
+          "description": "Scalable cloud infrastructure and migration services for improved performance and cost efficiency.",
+          "features": "AWS & Azure, Cloud Migration, Infrastructure as Code, Auto Scaling"
+        },
+        "seo-services": {
+          "title": "SEO Services",
+          "description": "Comprehensive SEO strategies to improve your online visibility and drive organic traffic growth.",
+          "features": "Technical SEO, Content Optimization, Link Building, Analytics & Reporting"
+        },
+        "design-services": {
+          "title": "Design Services",
+          "description": "User-centered design solutions including UI/UX design and brand identity development.",
+          "features": "UI/UX Design, Brand Identity, Prototyping, User Research"
+        },
+        "automation": {
+          "title": "Business Automation",
+          "description": "Intelligent automation solutions to streamline business processes and increase operational efficiency.",
+          "features": "Process Automation, Workflow Optimization, Integration Solutions, RPA Implementation"
+        },
+        "ai-development": {
+          "title": "AI Development",
+          "description": "Custom AI solutions and machine learning integration to enhance business intelligence and automation.",
+          "features": "Machine Learning, Natural Language Processing, Computer Vision, AI Integration"
+        },
+        "saas-development": {
+          "title": "SaaS Development",
+          "description": "Scalable Software-as-a-Service platforms with multi-tenant architecture and subscription management.",
+          "features": "Multi-tenant Architecture, Subscription Management, API Development, Scalable Infrastructure"
+        }
+      },
+      "cta": {
+        "title": "Ready to Transform Your Business?",
+        "description": "Let's discuss your project requirements and create a custom solution that drives your business forward.",
+        "primaryButton": "Start Your Project",
+        "secondaryButton": "View Portfolio"
+      }
+    }
   }
 }

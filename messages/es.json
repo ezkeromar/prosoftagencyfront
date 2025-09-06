@@ -1,15 +1,245 @@
 {
-  "Navigation": {
-    "home": "Inicio",
-    "about": "Acerca de",
-    "contact": "Contacto"
+  "Header": {
+    "nav": {
+      "home": "Inicio",
+      "services": "Servicios",
+      "about": "Acerca de",
+      "portfolio": "Portafolio",
+      "contact": "Contacto"
+    },
+    "cta": "Comenzar"
   },
-  "HomePage": {
-    "title": "Bienvenido a Next.js",
-    "subtitle": "Una aplicación web moderna con modo oscuro y soporte multi-idioma",
-    "description": "Este proyecto incluye Tailwind CSS, shadcn/ui, Framer Motion, next-themes, y soporte i18n.",
-    "getStarted": "Comenzar",
-    "learnMore": "Saber más"
+  "Hero": {
+    "badge": "Agencia Digital Líder",
+    "title": "Transforme Su Negocio con Soluciones de Software Profesionales",
+    "subtitle": "Creamos aplicaciones web y móviles potentes que impulsan el crecimiento y ofrecen experiencias de usuario excepcionales",
+    "description": "Desde desarrollo web personalizado hasta aplicaciones móviles y soluciones de comercio electrónico, ayudamos a las empresas a escalar con tecnología de vanguardia.",
+    "cta": {
+      "primary": "Iniciar Su Proyecto",
+      "secondary": "Ver Demo"
+    },
+    "features": {
+      "trusted": "Confiado por 200+ clientes",
+      "experience": "10+ años de experiencia",
+      "support": "Soporte 24/7"
+    }
+  },
+  "Services": {
+    "title": "Nuestros Servicios",
+    "subtitle": "Soluciones digitales integrales adaptadas a las necesidades de su negocio",
+    "webDev": {
+      "title": "Desarrollo Web",
+      "description": "Sitios web y aplicaciones web personalizadas construidas con tecnologías modernas",
+      "features": [
+        "Diseño responsive para todos los dispositivos",
+        "Arquitectura optimizada para SEO",
+        "Carga rápida y rendimiento"
+      ]
+    },
+    "mobileDev": {
+      "title": "Desarrollo Móvil",
+      "description": "Aplicaciones móviles nativas y multiplataforma para iOS y Android",
+      "features": [
+        "React Native y Flutter",
+        "iOS y Android nativos",
+        "Soluciones multiplataforma"
+      ]
+    },
+    "ecommerce": {
+      "title": "Soluciones E-commerce",
+      "description": "Tiendas online completas con integración de pagos y gestión de inventario",
+      "features": [
+        "Shopify y WooCommerce",
+        "Integración de pasarela de pagos",
+        "Gestión de inventario"
+      ]
+    },
+    "seo": {
+      "title": "SEO y Marketing Digital",
+      "description": "Impulse su presencia online con nuestros servicios de SEO y marketing digital",
+      "features": [
+        "Optimización para motores de búsqueda",
+        "Estrategia de marketing de contenidos",
+        "Gestión de redes sociales"
+      ]
+    },
+    "design": {
+      "title": "Diseño UI/UX",
+      "description": "Diseños hermosos e intuitivos que mejoran la experiencia del usuario",
+      "features": [
+        "Investigación de experiencia de usuario",
+        "Diseño de interfaz",
+        "Prototipado y pruebas"
+      ]
+    },
+    "aiDev": {
+      "title": "Desarrollo e Integración de IA",
+      "description": "Transforme su negocio con soluciones de IA personalizadas y sistemas de automatización inteligente.",
+      "features": [
+        "Desarrollo de modelos de IA personalizados",
+        "Integración de aprendizaje automático",
+        "Soluciones empresariales impulsadas por IA"
+      ]
+    },
+    "automation": {
+      "title": "Automatización de Procesos Empresariales",
+      "description": "Optimice las operaciones con automatización inteligente y optimización de flujos de trabajo.",
+      "features": [
+        "Sistemas de automatización de flujos de trabajo",
+        "Consultoría de optimización de procesos",
+        "Integración con herramientas existentes"
+      ]
+    },
+    "saas": {
+      "title": "Desarrollo SaaS",
+      "description": "Construya plataformas Software-as-a-Service escalables con gestión de suscripciones y multi-tenancy.",
+      "features": [
+        "Arquitectura multi-inquilino",
+        "Sistemas de suscripción y facturación",
+        "Desarrollo API-first"
+      ]
+    },
+    "cloud": {
+      "title": "Soluciones en la Nube",
+      "description": "Infraestructura en la nube escalable y soluciones de implementación para aplicaciones modernas.",
+      "features": [
+        "Implementación AWS/Azure/GCP",
+        "Infraestructura de escalado automático",
+        "Pipelines DevOps y CI/CD"
+      ]
+    },
+    "learnMore": "Saber Más"
+  },
+  "About": {
+    "badge": "Acerca de ProSoft Agency",
+    "title": "Su Socio Digital de Confianza",
+    "description": "En ProSoft Agency, combinamos innovación con precisión para crear experiencias digitales que conectan, convierten y hacen crecer su negocio. Nuestra misión es crear soluciones que reflejen su marca y entreguen resultados del mundo real.",
+    "points": {
+      "innovation": "Tecnología de vanguardia y soluciones innovadoras",
+      "quality": "Código de alta calidad y procesos de prueba rigurosos",
+      "support": "Soporte dedicado y asociaciones a largo plazo"
+    },
+    "stats": {
+      "projects": "Proyectos Exitosos",
+      "satisfaction": "Satisfacción del Cliente",
+      "experience": "Años de Experiencia",
+      "countries": "Países Atendidos"
+    },
+    "cta": "Conocer Más Sobre Nosotros"
+  },
+  "Portfolio": {
+    "title": "Nuestro Trabajo",
+    "subtitle": "Mostrando nuestros últimos proyectos e historias de éxito",
+    "projects": {
+      "ecommerce": {
+        "title": "Plataforma E-commerce",
+        "description": "Un marketplace online integral con características avanzadas",
+        "category": "E-commerce"
+      },
+      "mobile": {
+        "title": "App Bancaria Móvil",
+        "description": "Solución bancaria móvil segura y fácil de usar",
+        "category": "App Móvil"
+      },
+      "featuresSection": {
+        "title": "Características E-commerce Integrales",
+        "description": "Todo lo que necesitas para construir, lanzar y escalar un negocio en línea exitoso."
+      },
+      "benefitsSection": {
+        "title": "Transforma Tu Negocio en Línea",
+        "description": "Nuestras soluciones e-commerce están diseñadas para maximizar conversiones, mejorar la experiencia del cliente y escalar con el crecimiento de tu negocio."
+      },
+      "processSection": {
+        "title": "Proceso de Desarrollo E-commerce",
+        "step1Title": "Análisis de Negocio",
+        "step1Description": "Entender tus productos, mercado objetivo y objetivos comerciales",
+        "step2Title": "Selección de Plataforma",
+        "step2Description": "Elegir la plataforma e-commerce adecuada para tus necesidades",
+        "step3Title": "Diseño y Desarrollo",
+        "step3Description": "Crear diseños personalizados y construir tu tienda en línea",
+        "step4Title": "Integración y Pruebas",
+        "step4Description": "Pasarelas de pago, envíos y pruebas exhaustivas",
+        "step5Title": "Lanzamiento y Optimización",
+        "step5Description": "Puesta en marcha y optimización continua del rendimiento"
+      },
+      "saas": {
+        "title": "Dashboard SaaS",
+        "description": "Panel de análisis para inteligencia de negocios",
+        "category": "Plataforma SaaS"
+      },
+      "corporate": {
+        "title": "Sitio Web Corporativo",
+        "description": "Sitio web profesional para una firma consultora líder",
+        "category": "Sitio Web"
+      }
+    },
+    "viewAll": "Ver Todos los Proyectos"
+  },
+  "Contact": {
+    "title": "Contáctanos",
+    "subtitle": "¿Listo para iniciar su proyecto? Hablemos sobre cómo podemos ayudarle a alcanzar sus objetivos.",
+    "form": {
+      "title": "Envíanos un mensaje",
+      "firstName": "Nombre",
+      "firstNamePlaceholder": "Ingrese su nombre",
+      "lastName": "Apellido",
+      "lastNamePlaceholder": "Ingrese su apellido",
+      "email": "Dirección de Email",
+      "emailPlaceholder": "Ingrese su email",
+      "company": "Empresa",
+      "companyPlaceholder": "Ingrese el nombre de su empresa",
+      "message": "Mensaje",
+      "messagePlaceholder": "Cuéntanos sobre su proyecto...",
+      "submit": "Enviar Mensaje"
+    },
+    "info": {
+      "email": {
+        "title": "Escríbenos"
+      },
+      "phone": {
+        "title": "Llámanos"
+      },
+      "address": {
+        "title": "Visítanos",
+        "content": "Londres, Reino Unido"
+      },
+      "hours": {
+        "title": "Horario de Atención",
+        "content": "Lun - Vie: 9:00 AM - 6:00 PM GMT"
+      }
+    },
+    "cta": {
+      "title": "¿Necesita asistencia inmediata?",
+      "description": "Reserve una llamada de consulta gratuita con nuestros expertos",
+      "button": "Programar Llamada"
+    }
+  },
+  "Footer": {
+    "description": "Agencia de desarrollo de software profesional especializada en aplicaciones web y móviles. Ayudamos a las empresas a crecer con soluciones digitales innovadoras.",
+    "quickLinks": {
+      "title": "Enlaces Rápidos",
+      "services": "Servicios",
+      "about": "Acerca de",
+      "portfolio": "Portafolio",
+      "contact": "Contacto"
+    },
+    "services": {
+      "title": "Servicios",
+      "webDev": "Desarrollo Web",
+      "mobileDev": "Desarrollo Móvil",
+      "ecommerce": "E-commerce",
+      "seo": "SEO y Marketing"
+    },
+    "contact": {
+      "title": "Información de Contacto",
+      "address": "Londres, Reino Unido"
+    },
+    "legal": {
+      "privacy": "Política de Privacidad",
+      "terms": "Términos de Servicio",
+      "cookies": "Política de Cookies"
+    },
+    "copyright": " 2024 ProSoft Agency. Todos los derechos reservados."
   },
   "ThemeToggle": {
     "light": "Claro",
@@ -20,6 +250,768 @@
     "selectLanguage": "Seleccionar idioma",
     "english": "English",
     "french": "Français",
-    "spanish": "Español"
+    "spanish": "Español",
+    "arabic": "العربية"
+  },
+  "ServiceCTA": {
+    "title": "¿Listo para Comenzar?",
+    "subtitle": "Hablemos de tu proyecto y exploremos cómo podemos ayudar a transformar tu negocio con nuestros servicios expertos.",
+    "email": {
+      "title": "Envíanos un Email",
+      "description": "Envíanos un mensaje detallado sobre tu proyecto",
+      "action": "Enviar Email"
+    },
+    "whatsapp": {
+      "title": "Chat WhatsApp",
+      "description": "Chat rápido para preguntas inmediatas",
+      "action": "Iniciar Chat"
+    },
+    "call": {
+      "title": "Reservar una Llamada",
+      "description": "Programa una consulta con nuestros expertos",
+      "action": "Programar Llamada"
+    }
+  },
+  "EcommercePage": {
+    "meta": {
+      "title": "Servicios de Desarrollo E-commerce | Desarrollo de Tienda Online | ProSoft Agency",
+      "description": "Construye plataformas e-commerce potentes y escalables que impulsen las ventas y ofrezcan experiencias de compra excepcionales. Soluciones e-commerce personalizadas e integraciones de marketplace.",
+      "keywords": "desarrollo e-commerce, tienda online, desarrollo shopify, woocommerce, magento, e-commerce personalizado, integración de pagos, carrito de compras"
+    },
+    "title": "Desarrollo E-commerce",
+    "subtitle": "Construye Tiendas Online Potentes que Impulsen las Ventas",
+    "description": "Transforma tu idea de negocio en una tienda online rentable con plataformas e-commerce personalizadas y escalables, integraciones de pago fluidas y experiencias de usuario optimizadas para la conversión.",
+    "sections": {
+      "features": {
+        "title": "Soluciones E-commerce que Ofrecemos",
+        "description": "Servicios integrales de desarrollo e-commerce para construir, optimizar y escalar tu negocio online."
+      },
+      "platforms": {
+        "title": "Plataformas E-commerce con las que Trabajamos",
+        "description": "Nos especializamos en plataformas e-commerce líderes para crear la solución perfecta para las necesidades de tu negocio."
+      },
+      "benefits": {
+        "title": "Por Qué Elegir Nuestros Servicios E-commerce",
+        "description": "Impulsa más ventas y haz crecer tu negocio online con nuestras soluciones e-commerce probadas."
+      },
+      "featuresSection": {
+        "title": "Características E-commerce Integrales",
+        "description": "Todo lo que necesitas para construir, lanzar y escalar un negocio online exitoso."
+      },
+      "benefitsSection": {
+        "title": "Transforma tu Negocio Online",
+        "description": "Nuestras soluciones e-commerce están diseñadas para maximizar conversiones, mejorar la experiencia del cliente y escalar con el crecimiento de tu negocio."
+      },
+      "processSection": {
+        "title": "Proceso de Desarrollo E-commerce",
+        "step1Title": "Análisis de Negocio",
+        "step1Description": "Entender tus productos, mercado objetivo y objetivos comerciales",
+        "step2Title": "Selección de Plataforma",
+        "step2Description": "Elegir la plataforma e-commerce adecuada para tus necesidades",
+        "step3Title": "Diseño y Desarrollo",
+        "step3Description": "Crear diseños personalizados y construir tu tienda online",
+        "step4Title": "Integración y Pruebas",
+        "step4Description": "Pasarelas de pago, envíos y pruebas exhaustivas",
+        "step5Title": "Lanzamiento y Optimización",
+        "step5Description": "Poner en marcha y optimizar continuamente el rendimiento"
+      }
+    },
+    "featuresData": {
+      "feature1Title": "Plataformas E-commerce Personalizadas",
+      "feature1Description": "Tiendas online a medida construidas con tecnologías modernas para experiencias de compra únicas y características avanzadas.",
+      "feature2Title": "Integraciones de Pago Seguras",
+      "feature2Description": "Múltiples pasarelas de pago con cifrado SSL y cumplimiento PCI para transacciones seguras y confianza del cliente.",
+      "feature3Title": "Diseño Mobile-First",
+      "feature3Description": "Experiencias de compra optimizadas para móvil con diseño responsivo y rendimiento rápido en todos los dispositivos.",
+      "feature4Title": "Analíticas e Informes",
+      "feature4Description": "Dashboards integrales con seguimiento de ventas, comportamiento del cliente e insights para optimizar el rendimiento.",
+      "feature5Title": "Gestión de Inventario",
+      "feature5Description": "Sistemas avanzados de gestión de inventario con seguimiento en tiempo real, alertas automáticas e integraciones multicanal.",
+      "feature6Title": "Optimización SEO",
+      "feature6Description": "Características SEO integradas para mejorar la visibilidad en motores de búsqueda y atraer tráfico orgánico."
+    },
+    "platformsData": {
+      "platform1Title": "Shopify Plus",
+      "platform1Description": "Plataforma e-commerce de nivel empresarial",
+      "platform1Feature1": "Escalabilidad ilimitada",
+      "platform1Feature2": "Checkout personalizado",
+      "platform1Feature3": "APIs avanzadas",
+      "platform1Feature4": "Soporte prioritario",
+      "platform2Title": "WooCommerce",
+      "platform2Description": "Solución e-commerce flexible para WordPress",
+      "platform2Feature1": "Personalización completa",
+      "platform2Feature2": "Extensiones ricas",
+      "platform2Feature3": "SEO optimizado",
+      "platform2Feature4": "Costo-efectivo",
+      "platform3Title": "Magento Commerce",
+      "platform3Description": "Plataforma robusta para grandes empresas",
+      "platform3Feature1": "Multi-tiendas",
+      "platform3Feature2": "B2B avanzado",
+      "platform3Feature3": "Personalización extensa",
+      "platform3Feature4": "Alto rendimiento",
+      "platform4Title": "Soluciones Personalizadas",
+      "platform4Description": "Desarrollo e-commerce a medida",
+      "platform4Feature1": "Arquitectura única",
+      "platform4Feature2": "Integraciones especializadas",
+      "platform4Feature3": "Escalabilidad máxima",
+      "platform4Feature4": "Control total"
+    },
+      "benefitsData": {
+        "benefit1": "Aumenta las ventas online hasta un 300% con experiencias de compra optimizadas",
+        "benefit2": "Reduce costos operacionales a través de automatización de procesos de pedidos",
+        "benefit3": "Expansión de mercado con capacidades de venta multicanal e internacional",
+        "benefit4": "Mejora la lealtad del cliente con experiencias personalizadas y servicio fluido",
+        "benefit5": "Insights de datos en tiempo real para decisiones comerciales informadas",
+        "benefit6": "Escalabilidad para manejar crecimiento de tráfico y ventas sin problemas de rendimiento"
+      },
+      "metricsData": {
+        "title": "Métricas de Éxito E-commerce",
+        "conversionRate": "Aumento de Tasa de Conversión",
+        "mobileSales": "Crecimiento de Ventas Móvil",
+        "pageSpeed": "Velocidad de Carga de Página",
+        "satisfaction": "Satisfacción del Cliente"
+      }
+    },
+  "SEOPage": {
+    "meta": {
+      "title": "Servicios SEO y Marketing Digital | Optimización para Motores de Búsqueda | ProSoft Agency",
+      "description": "Domina los resultados de búsqueda e impulsa el crecimiento orgánico con estrategias SEO integrales. SEO técnico, optimización de contenido y servicios SEO local.",
+      "keywords": "servicios SEO, optimización para motores de búsqueda, marketing digital, investigación de palabras clave, SEO técnico, SEO local, optimización de contenido"
+    },
+    "title": "Servicios SEO y Marketing Digital",
+    "subtitle": "Domina los Resultados de Búsqueda e Impulsa el Crecimiento Orgánico",
+    "description": "Mejora el ranking de tu sitio web en los motores de búsqueda y genera tráfico orgánico con estrategias SEO integrales y marketing digital basado en datos que ofrece resultados medibles."
+  },
+  "DesignPage": {
+    "meta": {
+      "title": "Servicios de Diseño UI/UX | Diseño de Experiencia de Usuario | ProSoft Agency",
+      "description": "Crea experiencias digitales impresionantes con diseño centrado en el usuario. Diseño UI/UX, diseño de aplicaciones móviles, diseño web y sistemas completos de identidad de marca.",
+      "keywords": "diseño UI, diseño UX, diseño de aplicaciones móviles, diseño web, identidad de marca, prototipado, sistemas de diseño"
+    },
+    "title": "Servicios de Diseño e Identidad de Marca",
+    "subtitle": "Crea Experiencias Digitales Impresionantes Centradas en el Usuario",
+    "description": "Diseña experiencias digitales cautivadoras e intuitivas que involucren a los usuarios y logren tus objetivos comerciales a través del diseño UI/UX estratégico e identidad de marca integral."
+  },
+  "CloudPage": {
+    "meta": {
+      "title": "Servicios Cloud e Infraestructura | Migración Cloud | ProSoft Agency",
+      "description": "Transforma tu negocio con soluciones cloud escalables y seguras. Migración cloud, infraestructura como código y experiencia multi-cloud.",
+      "keywords": "servicios cloud, migración cloud, AWS, Microsoft Azure, Google Cloud, infraestructura como código, DevOps, arquitectura cloud"
+    },
+    "title": "Servicios Cloud e Infraestructura",
+    "subtitle": "Transforma tu Negocio con Soluciones Cloud Escalables y Seguras",
+    "description": "Migra a la nube con confianza usando nuestros servicios especializados de migración e infraestructura. Optimiza el rendimiento, reduce costos y mejora la escalabilidad.",
+    "sections": {
+      "services": {
+        "title": "Soluciones Cloud que Proporcionamos",
+        "description": "Servicios cloud de extremo a extremo desde estrategia y migración hasta optimización y gestión continuas."
+      },
+      "platforms": {
+        "title": "Plataformas Cloud con las que Trabajamos",
+        "description": "Experiencia multi-cloud en plataformas líderes para encontrar la mejor opción para las necesidades de tu negocio."
+      },
+      "benefits": {
+        "title": "Beneficios de la Migración Cloud",
+        "description": "Experimenta un rendimiento mejorado, costos reducidos y escalabilidad mejorada con nuestras soluciones cloud."
+      },
+      "cloudResults": {
+        "title": "Resultados de la Transformación Cloud",
+        "costReduction": "Reducción de Costos - 50%",
+        "deploymentSpeed": "Velocidad de Implementación - 10x Más Rápido",
+        "uptime": "Tiempo de Actividad - 99.9%",
+        "scalability": "Escalabilidad - Ilimitada",
+        "Faster": "Más Rápido",
+        "Unlimited": "Ilimitada"
+      },
+      "cloudServicesSection": {
+        "title": "Soluciones Cloud Completas",
+        "description": "Desde estrategia hasta implementación, proporcionamos servicios cloud de extremo a extremo que modernizan tu infraestructura y aceleran tu transformación digital."
+      },
+      "servicesData": {
+        "service1Title": "Migración Cloud",
+        "service1Description": "Migración perfecta de tus aplicaciones y datos a plataformas cloud modernas.",
+        "service2Title": "Infraestructura como Código",
+        "service2Description": "Aprovisionamiento y gestión automatizada de infraestructura usando prácticas DevOps modernas.",
+        "service3Title": "Soluciones de Base de Datos",
+        "service3Description": "Arquitecturas de base de datos escalables optimizadas para rendimiento y confiabilidad.",
+        "service4Title": "Seguridad y Cumplimiento",
+        "service4Description": "Medidas de seguridad de nivel empresarial y cumplimiento con estándares de la industria.",
+        "service5Title": "Monitoreo y Análisis",
+        "service5Description": "Monitoreo integral, registro y análisis para rendimiento óptimo.",
+        "service6Title": "Optimización de Rendimiento",
+        "service6Description": "Optimizar recursos cloud para máximo rendimiento y eficiencia de costos."
+      },
+      "platformsData": {
+        "platform1Title": "Amazon Web Services (AWS)",
+        "platform1Description": "Servicios cloud integrales con infraestructura global",
+        "platform1Benefit1": "EC2 & Lambda",
+        "platform1Benefit2": "S3 & RDS",
+        "platform1Benefit3": "CloudFormation",
+        "platform1Benefit4": "Auto Scaling",
+        "platform2Title": "Microsoft Azure",
+        "platform2Description": "Plataforma cloud enfocada en empresas con capacidades híbridas",
+        "platform2Benefit1": "Azure Functions",
+        "platform2Benefit2": "Cosmos DB",
+        "platform2Benefit3": "Active Directory",
+        "platform2Benefit4": "Servicios DevOps",
+        "platform3Title": "Google Cloud Platform",
+        "platform3Description": "Servicios cloud enfocados en IA/ML con análisis avanzados",
+        "platform3Benefit1": "Compute Engine",
+        "platform3Benefit2": "BigQuery",
+        "platform3Benefit3": "Kubernetes Engine",
+        "platform3Benefit4": "APIs IA/ML",
+        "platform4Title": "Soluciones Multi-Cloud",
+        "platform4Description": "Arquitecturas híbridas y multi-cloud para máxima flexibilidad",
+        "platform4Benefit1": "Independencia de proveedor",
+        "platform4Benefit2": "Mitigación de riesgos",
+        "platform4Benefit3": "Lo mejor de su clase",
+        "platform4Benefit4": "Alcance global"
+      },
+      "cloudBenefitsData": {
+        "benefit1": "Reducir costos de infraestructura en 40-60%",
+        "benefit2": "Mejorar escalabilidad y flexibilidad",
+        "benefit3": "Mejorar seguridad y cumplimiento",
+        "benefit4": "Aumentar velocidad de implementación 10x",
+        "benefit5": "Habilitar alcance y disponibilidad globales",
+        "benefit6": "Simplificar mantenimiento y actualizaciones"
+      },
+      "features": {
+        "title": "Soluciones Cloud Completas",
+        "description": "Desde estrategia hasta implementación, proporcionamos servicios cloud de extremo a extremo que modernizan tu infraestructura y aceleran tu transformación digital."
+      },
+      "process": {
+        "title": "Proceso de Migración Cloud"
+      },
+      "processData": {
+        "step1Title": "Evaluación y Planificación",
+        "step1Description": "Evaluar infraestructura actual y crear estrategia de migración",
+        "step2Title": "Diseño de Arquitectura",
+        "step2Description": "Diseñar arquitectura cloud escalable para tus necesidades",
+        "step3Title": "Ejecución de Migración",
+        "step3Description": "Migrar aplicaciones y datos con tiempo de inactividad mínimo",
+        "step4Title": "Pruebas y Validación",
+        "step4Description": "Pruebas integrales para asegurar que todo funcione perfectamente",
+        "step5Title": "Optimización y Monitoreo",
+        "step5Description": "Optimización y monitoreo continuos para rendimiento máximo"
+      }
+    }
+  },
+  "AIPage": {
+    "meta": {
+      "title": "Servicios de Desarrollo IA e Integración | Aprendizaje Automático | ProSoft Agency",
+      "description": "Transforma tu negocio con soluciones IA personalizadas, integración de aprendizaje automático y automatización inteligente. Desarrolladores IA expertos creando aplicaciones escalables potenciadas por IA.",
+      "keywords": "desarrollo IA, aprendizaje automático, inteligencia artificial, integración IA, soluciones IA personalizadas, modelos ML, automatización IA, sistemas inteligentes"
+    },
+    "title": "Desarrollo e Integración de IA",
+    "subtitle": "Transforma tu Negocio con Soluciones IA Personalizadas",
+    "description": "Aprovecha el poder de la inteligencia artificial y el aprendizaje automático para automatizar procesos, obtener insights valiosos y crear experiencias de usuario inteligentes que impulsen el crecimiento empresarial."
+  },
+  "AutomationPage": {
+    "title": "Automatización de Procesos de Negocio",
+    "subtitle": "Automatiza. Optimiza. Acelera",
+    "description": "Transforma las operaciones de tu negocio con soluciones de automatización inteligentes que eliminan tareas manuales, reducen costos y aumentan la productividad. Deja que la tecnología maneje la rutina mientras tu equipo se enfoca en el crecimiento.",
+    "sections": {
+      "features": {
+        "title": "Soluciones de Automatización Integrales",
+        "description": "Desde la automatización simple de tareas hasta la optimización compleja de procesos empresariales, diseñamos e implementamos soluciones que transforman cómo opera tu negocio"
+      },
+      "processTypes": {
+        "title": "Automatización a Través de Funciones Empresariales",
+        "description": "Automatizamos procesos empresariales críticos en todos los departamentos, entregando mejoras medibles en eficiencia y precisión."
+      },
+      "benefits": {
+        "title": "Beneficios de la Migración Cloud",
+        "description": "Experimenta un rendimiento mejorado, costos reducidos y escalabilidad mejorada con nuestras soluciones cloud."
+      },
+      "cloudResults": {
+        "title": "Resultados de la Transformación Cloud",
+        "costReduction": "Reducción de Costos - 50%",
+        "deploymentSpeed": "Velocidad de Implementación - 10x Más Rápido",
+        "uptime": "Tiempo de Actividad - 99.9%",
+        "scalability": "Escalabilidad - Ilimitada",
+        "Faster": "Más Rápido",
+        "Unlimited": "Ilimitada"
+      },
+      "cloudServicesSection": {
+        "title": "Soluciones Cloud Completas",
+        "description": "Desde estrategia hasta implementación, proporcionamos servicios cloud de extremo a extremo que modernizan tu infraestructura y aceleran tu transformación digital."
+      },
+      "servicesData": {
+        "service1Title": "Migración Cloud",
+        "service1Description": "Migración perfecta de tus aplicaciones y datos a plataformas cloud modernas.",
+        "service2Title": "Infraestructura como Código",
+        "service2Description": "Aprovisionamiento y gestión automatizados de infraestructura usando prácticas DevOps modernas.",
+        "service3Title": "Soluciones de Base de Datos",
+        "service3Description": "Arquitecturas de bases de datos escalables optimizadas para rendimiento y confiabilidad.",
+        "service4Title": "Seguridad y Cumplimiento",
+        "service4Description": "Medidas de seguridad de nivel empresarial y cumplimiento con estándares de la industria.",
+        "service5Title": "Monitoreo y Análisis",
+        "service5Description": "Monitoreo, registro y análisis integrales para un rendimiento óptimo.",
+        "service6Title": "Optimización de Rendimiento",
+        "service6Description": "Optimizar recursos cloud para máximo rendimiento y eficiencia de costos."
+      },
+      "platformsData": {
+        "platform1Title": "Amazon Web Services (AWS)",
+        "platform1Description": "Servicios cloud integrales con infraestructura global",
+        "platform1Benefit1": "EC2 & Lambda",
+        "platform1Benefit2": "S3 & RDS",
+        "platform1Benefit3": "CloudFormation",
+        "platform1Benefit4": "Auto Scaling",
+        "platform2Title": "Microsoft Azure",
+        "platform2Description": "Plataforma cloud enfocada en empresas con capacidades híbridas",
+        "platform2Benefit1": "Azure Functions",
+        "platform2Benefit2": "Cosmos DB",
+        "platform2Benefit3": "Active Directory",
+        "platform2Benefit4": "Servicios DevOps",
+        "platform3Title": "Google Cloud Platform",
+        "platform3Description": "Servicios cloud enfocados en IA/ML con análisis avanzados",
+        "platform3Benefit1": "Compute Engine",
+        "platform3Benefit2": "BigQuery",
+        "platform3Benefit3": "Kubernetes Engine",
+        "platform3Benefit4": "APIs IA/ML",
+        "platform4Title": "Soluciones Multi-Cloud",
+        "platform4Description": "Arquitecturas híbridas y multi-cloud para máxima flexibilidad",
+        "platform4Benefit1": "Independencia de proveedor",
+        "platform4Benefit2": "Mitigación de riesgos",
+        "platform4Benefit3": "Lo mejor de su clase",
+        "platform4Benefit4": "Alcance global"
+      },
+      "cloudBenefitsData": {
+        "benefit1": "Reducir costos de infraestructura en 40-60%",
+        "benefit2": "Mejorar escalabilidad y flexibilidad",
+        "benefit3": "Mejorar seguridad y cumplimiento",
+        "benefit4": "Aumentar velocidad de despliegue 10x",
+        "benefit5": "Habilitar alcance y disponibilidad globales",
+        "benefit6": "Simplificar mantenimiento y actualizaciones"
+      },
+      "designResults": {
+        "title": "Métricas de Impacto del Diseño",
+        "userEngagement": "Participación del Usuario",
+        "conversionRate": "Tasa de Conversión",
+        "userSatisfaction": "Satisfacción del Usuario",
+        "brandRecognition": "Reconocimiento de Marca"
+      },
+      "designServicesSection": {
+        "title": "Soluciones de Diseño Completas",
+        "description": "Desde conceptos iniciales hasta implementaciones finales, proporcionamos servicios de diseño integrales que dan vida a tu visión y superan las expectativas del usuario."
+      },
+      "technologies": {
+        "title": "Tecnologías de Automatización que Usamos",
+        "description": "Aprovechamos plataformas y herramientas de automatización de vanguardia para entregar soluciones robustas y escalables."
+      },
+      "roi": {
+        "title": "El ROI de la Automatización Empresarial",
+        "description": "La automatización de procesos empresariales no se trata solo de eficiencia—se trata de transformación. Las empresas que adoptan la automatización ven mejoras dramáticas en productividad, precisión y satisfacción de empleados mientras reducen costos operativos."
+      },
+      "implementation": {
+        "title": "Proceso de Implementación de Automatización",
+        "description": "Nuestra metodología probada garantiza una implementación exitosa de automatización con mínima interrupción a tus operaciones.",
+        "step1Title": "Evaluación de Procesos",
+        "step1Description": "Analizar flujos de trabajo actuales e identificar oportunidades de automatización",
+        "step2Title": "Diseño de Soluciones",
+        "step2Description": "Diseñar flujos de automatización personalizados y puntos de integración",
+        "step3Title": "Desarrollo y Pruebas",
+        "step3Description": "Construir y probar rigurosamente soluciones de automatización",
+        "step4Title": "Despliegue y Entrenamiento",
+        "step4Description": "Desplegar soluciones y entrenar a tu equipo",
+        "step5Title": "Monitoreo y Optimización",
+        "step5Description": "Monitoreo continuo y optimización del rendimiento"
+      },
+      "featuresData": {
+        "feature1Title": "Automatización de Flujo de Trabajo Personalizada",
+        "feature1Description": "Diseñar e implementar flujos de trabajo automatizados que eliminan tareas repetitivas y optimizan tus procesos empresariales de extremo a extremo.",
+        "feature2Title": "Automatización Robótica de Procesos (RPA)",
+        "feature2Description": "Desplegar robots de software para manejar tareas rutinarias como entrada de datos, generación de informes e integraciones de sistemas con 99.9% de precisión.",
+        "feature3Title": "Integración de Sistemas y APIs",
+        "feature3Description": "Conectar sistemas y aplicaciones dispares para crear un flujo de datos sin interrupciones y eliminar la transferencia manual de datos entre plataformas.",
+        "feature4Title": "Análisis y Optimización de Procesos",
+        "feature4Description": "Monitorear, analizar y optimizar continuamente tus procesos automatizados con paneles en tiempo real y métricas de rendimiento.",
+        "feature5Title": "Programación y Gestión de Tareas",
+        "feature5Description": "Sistemas de programación automatizados que gestionan recursos, citas y asignaciones de tareas basados en reglas predefinidas y prioridades.",
+        "feature6Title": "Automatización de Decisiones",
+        "feature6Description": "Implementar sistemas inteligentes de toma de decisiones que usan reglas de negocio e IA para tomar decisiones consistentes y precisas a escala."
+      },
+      "processTypesData": {
+        "process1Title": "Incorporación de Clientes",
+        "process1Description": "Registro y configuración automatizada de clientes",
+        "process1Benefit1": "Incorporación más rápida",
+        "process1Benefit2": "Errores reducidos",
+        "process1Benefit3": "Mejor experiencia",
+        "process1Benefit4": "Seguimiento de cumplimiento",
+        "process2Title": "Procesamiento de Facturas",
+        "process2Description": "Automatización completa de facturas",
+        "process2Benefit1": "Extracción automática de datos",
+        "process2Benefit2": "Flujos de aprobación",
+        "process2Benefit3": "Procesamiento de pagos",
+        "process2Benefit4": "Pistas de auditoría",
+        "process3Title": "RRHH y Nómina",
+        "process3Description": "Automatización de procesos de recursos humanos",
+        "process3Benefit1": "Incorporación de empleados",
+        "process3Benefit2": "Gestión de permisos",
+        "process3Benefit3": "Procesamiento de nómina",
+        "process3Benefit4": "Seguimiento de rendimiento",
+        "process4Title": "Gestión de Inventario",
+        "process4Description": "Procesos automatizados de stock y cadena de suministro",
+        "process4Benefit1": "Monitoreo de stock",
+        "process4Benefit2": "Reabastecimiento automático",
+        "process4Benefit3": "Gestión de proveedores",
+        "process4Benefit4": "Optimización de costos"
+      },
+      "automationBenefitsData": {
+        "benefit1": "Reducir costos operativos hasta un 60% a través de la automatización de procesos",
+        "benefit2": "Eliminar errores humanos y mejorar la precisión al 99.9%",
+        "benefit3": "Liberar empleados para enfocarse en actividades estratégicas de alto valor",
+        "benefit4": "Lograr operaciones 24/7 con sistemas automatizados que nunca duermen",
+        "benefit5": "Mejorar el cumplimiento con procesos consistentes y auditables",
+        "benefit6": "Escalar operaciones sin aumento proporcional en la fuerza laboral"
+      }
+    }
+  },
+  "MobilePage": {
+    "meta": {
+      "title": "Servicios de Desarrollo de Aplicaciones Móviles | iOS y Android | ProSoft Agency",
+      "description": "Crea aplicaciones móviles nativas y multiplataforma potentes para iOS y Android. Desarrolladores móviles expertos creando aplicaciones fáciles de usar que impulsan el compromiso y el crecimiento empresarial.",
+      "keywords": "desarrollo de aplicaciones móviles, desarrollo iOS, desarrollo Android, React Native, Flutter, aplicaciones nativas, desarrollo multiplataforma, aplicaciones móviles"
+    },
+    "title": "Desarrollo de Aplicaciones Móviles",
+    "subtitle": "Crea Aplicaciones Móviles que los Usuarios Amen",
+    "description": "Crea aplicaciones móviles potentes y fáciles de usar para iOS y Android que involucren a los clientes, impulsen el crecimiento empresarial y brinden experiencias excepcionales en todos los dispositivos.",
+    "sections": {
+      "features": {
+        "title": "Soluciones Completas de Desarrollo Móvil",
+        "description": "Desde el concepto hasta el lanzamiento en la tienda de aplicaciones, proporcionamos servicios integrales de desarrollo móvil que combinan la excelencia técnica con principios de diseño centrados en el usuario."
+      },
+      "featuresData": {
+        "feature1Title": "Desarrollo Nativo iOS y Android",
+        "feature1Description": "Aplicaciones específicas de plataforma construidas con Swift y Kotlin para rendimiento óptimo, componentes de interfaz de usuario nativos y acceso completo a las características del dispositivo.",
+        "feature2Title": "Soluciones Multiplataforma",
+        "feature2Description": "Desarrollo rentable usando React Native y Flutter para crear aplicaciones que funcionan perfectamente en plataformas iOS y Android.",
+        "feature3Title": "Optimización de Rendimiento",
+        "feature3Description": "Aplicaciones ultrarrápidas con código optimizado, gestión eficiente de memoria y animaciones suaves para una experiencia de usuario excepcional.",
+        "feature4Title": "Seguridad y Protección de Datos",
+        "feature4Description": "Seguridad de nivel empresarial con cifrado de datos, autenticación segura y cumplimiento de regulaciones de privacidad como GDPR.",
+        "feature5Title": "Diseño de Experiencia de Usuario",
+        "feature5Description": "Interfaces intuitivas siguiendo pautas de diseño específicas de la plataforma para garantizar experiencias de usuario familiares y atractivas.",
+        "feature6Title": "Optimización de la Tienda de Aplicaciones",
+        "feature6Description": "Proceso completo de envío a la tienda de aplicaciones, optimización para mejor visibilidad y estrategias ASO continuas para aumentar las descargas."
+      },
+      "appTypes": {
+        "title": "Aplicaciones Móviles para Cada Industria",
+        "description": "Desarrollamos aplicaciones móviles en varias industrias, cada una adaptada a necesidades comerciales específicas y requisitos de usuario."
+      },
+      "appTypesData": {
+        "type1Title": "Aplicaciones de Comercio Electrónico",
+        "type1Description": "Aplicaciones de compras con integración de pagos",
+        "type1Feature1": "Catálogos de productos",
+        "type1Feature2": "Pagos seguros",
+        "type1Feature3": "Seguimiento de pedidos",
+        "type1Feature4": "Notificaciones push",
+        "type2Title": "Social y Comunicación",
+        "type2Description": "Aplicaciones de redes sociales y mensajería",
+        "type2Feature1": "Mensajería en tiempo real",
+        "type2Feature2": "Feeds sociales",
+        "type2Feature3": "Compartir medios",
+        "type2Feature4": "Perfiles de usuario",
+        "type3Title": "Negocios y Productividad",
+        "type3Description": "Soluciones empresariales y de productividad",
+        "type3Feature1": "Gestión de tareas",
+        "type3Feature2": "Colaboración en equipo",
+        "type3Feature3": "Compartir documentos",
+        "type3Feature4": "Análisis",
+        "type4Title": "Salud y Fitness",
+        "type4Description": "Aplicaciones de bienestar y atención médica",
+        "type4Feature1": "Seguimiento de actividad",
+        "type4Feature2": "Monitoreo de salud",
+        "type4Feature3": "Reserva de citas",
+        "type4Feature4": "Telemedicina"
+      },
+      "benefits": {
+        "title": "¿Por Qué Invertir en Desarrollo de Aplicaciones Móviles?",
+        "description": "Las aplicaciones móviles son esenciales para las empresas modernas. Con más de 6 mil millones de usuarios de smartphones en todo el mundo, las aplicaciones móviles proporcionan acceso directo a tus clientes y crean nuevas oportunidades de ingresos."
+      },
+      "benefitsData": {
+        "benefit1": "Alcanzar millones de usuarios a través de iOS App Store y Google Play",
+        "benefit2": "Aumentar el compromiso del cliente con notificaciones push y personalización",
+        "benefit3": "Generar ingresos a través de compras dentro de la aplicación y modelos de suscripción",
+        "benefit4": "Mejorar la lealtad de marca con experiencias móviles siempre accesibles",
+        "benefit5": "Aprovechar las características del dispositivo como cámara, GPS y sensores para funcionalidad mejorada",
+        "benefit6": "Escalar globalmente con soporte multiidioma y localización"
+      },
+      "process": {
+        "title": "Proceso de Desarrollo Móvil"
+      },
+      "processData": {
+        "step1Title": "Estrategia y Planificación",
+        "step1Description": "Definir objetivos de la aplicación, audiencia objetivo y requisitos técnicos",
+        "step2Title": "Diseño UI/UX",
+        "step2Description": "Crear wireframes, prototipos y diseños visuales",
+        "step3Title": "Desarrollo y Pruebas",
+        "step3Description": "Construir la aplicación con pruebas rigurosas en múltiples dispositivos",
+        "step4Title": "Lanzamiento en Tienda de Aplicaciones",
+        "step4Description": "Enviar a las tiendas de aplicaciones e implementar estrategias de marketing",
+        "step5Title": "Mantenimiento y Actualizaciones",
+        "step5Description": "Soporte continuo, actualizaciones y mejoras de características"
+      }
+    }
+  },
+  "AIDevelopmentPage": {
+    "meta": {
+      "title": "Servicios de Desarrollo e Integración de IA | ProSoft Agency",
+      "description": "Transforme su negocio con soluciones de IA personalizadas, integración de aprendizaje automático y automatización inteligente. Desarrolladores expertos en IA creando aplicaciones escalables impulsadas por IA.",
+      "keywords": "desarrollo IA, aprendizaje automático, inteligencia artificial, integración IA, soluciones IA personalizadas, modelos ML, automatización IA, sistemas inteligentes"
+    },
+    "hero": {
+      "badge": "Desarrollo e Integración de IA",
+      "title": "Libere el Poder de la Inteligencia Artificial",
+      "description": "Transforme las operaciones de su negocio con soluciones de IA personalizadas que aprenden, se adaptan y evolucionan. Desde modelos de aprendizaje automático hasta automatización inteligente, construimos sistemas de IA que generan resultados medibles y ventaja competitiva."
+    },
+    "features": {
+      "title": "Soluciones de IA Integrales para Empresas Modernas",
+      "description": "Nos especializamos en desarrollar e integrar tecnologías de IA que resuelven problemas comerciales reales, desde automatizar procesos complejos hasta generar insights accionables de sus datos."
+    },
+    "featuresData": {
+      "feature1Title": "Desarrollo de Modelos de IA Personalizados",
+      "feature1Description": "Construya modelos de aprendizaje automático a medida diseñados específicamente para sus necesidades comerciales, desde análisis predictivo hasta procesamiento de lenguaje natural.",
+      "feature2Title": "Chatbots Impulsados por IA",
+      "feature2Description": "IA conversacional inteligente que entiende el contexto, aprende de las interacciones y proporciona soporte al cliente 24/7 con respuestas similares a las humanas.",
+      "feature3Title": "Soluciones de Visión por Computadora",
+      "feature3Description": "Capacidades avanzadas de análisis de imágenes y videos para control de calidad, monitoreo de seguridad, imágenes médicas y sistemas de inspección automatizados.",
+      "feature4Title": "Análisis de Datos e Insights",
+      "feature4Description": "Transforme datos en bruto en insights accionables con análisis avanzados, reconocimiento de patrones y capacidades de modelado predictivo.",
+      "feature5Title": "Automatización de Procesos",
+      "feature5Description": "Automatización inteligente que se adapta y aprende, reduciendo el trabajo manual mientras mejora la precisión y eficiencia en sus operaciones.",
+      "feature6Title": "Sistemas de Recomendación",
+      "feature6Description": "Motores de recomendación personalizados que aumentan el compromiso, impulsan las ventas y mejoran la experiencia del usuario a través de la curación inteligente de contenido."
+    },
+    "useCases": {
+      "title": "Aplicaciones de IA en Todas las Industrias",
+      "description": "Nuestras soluciones de IA están transformando negocios en varios sectores, entregando valor tangible y ventajas competitivas."
+    },
+    "useCasesData": {
+      "ecommerce": {
+        "industry": "Comercio Electrónico",
+        "app1": "Recomendaciones de productos",
+        "app2": "Optimización de precios",
+        "app3": "Gestión de inventario",
+        "app4": "Análisis de comportamiento del cliente"
+      },
+      "healthcare": {
+        "industry": "Salud",
+        "app1": "Análisis de imágenes médicas",
+        "app2": "Descubrimiento de medicamentos",
+        "app3": "Monitoreo de pacientes",
+        "app4": "Asistencia diagnóstica"
+      },
+      "finance": {
+        "industry": "Finanzas",
+        "app1": "Detección de fraude",
+        "app2": "Evaluación de riesgos",
+        "app3": "Trading algorítmico",
+        "app4": "Puntuación crediticia"
+      },
+      "manufacturing": {
+        "industry": "Manufactura",
+        "app1": "Control de calidad",
+        "app2": "Mantenimiento predictivo",
+        "app3": "Optimización de cadena de suministro",
+        "app4": "Detección de defectos"
+      }
+    },
+    "benefits": {
+      "title": "¿Por Qué Invertir en Desarrollo de IA?",
+      "description": "La IA ya no es un lujo—es una necesidad para las empresas que quieren mantenerse competitivas. Nuestras soluciones de IA entregan ROI medible a través de mayor eficiencia, mejor toma de decisiones y experiencias de cliente mejoradas."
+    },
+    "benefitsData": {
+      "benefit1": "Reducir costos operacionales hasta 40% a través de automatización inteligente",
+      "benefit2": "Aumentar la velocidad de toma de decisiones con insights de IA en tiempo real",
+      "benefit3": "Mejorar la satisfacción del cliente con experiencias personalizadas",
+      "benefit4": "Escalar operaciones sin aumento proporcional en la fuerza laboral",
+      "benefit5": "Obtener ventaja competitiva a través de innovación basada en datos",
+      "benefit6": "Preparar su negocio para el futuro con capacidades de IA de vanguardia"
+    },
+    "process": {
+      "title": "Nuestro Enfoque de Desarrollo de IA"
+    },
+    "processData": {
+      "step1Title": "Estrategia y Evaluación de IA",
+      "step1Description": "Evaluar sus datos e identificar oportunidades de IA de alto impacto",
+      "step2Title": "Preparación y Modelado de Datos",
+      "step2Description": "Limpiar, preparar e ingeniería de características para rendimiento óptimo del modelo",
+      "step3Title": "Desarrollo y Entrenamiento de Modelos",
+      "step3Description": "Construir, entrenar y validar modelos de IA usando técnicas de vanguardia",
+      "step4Title": "Integración y Despliegue",
+      "step4Description": "Integrar sin problemas la IA en sus sistemas y flujos de trabajo existentes",
+      "step5Title": "Monitoreo y Optimización",
+      "step5Description": "Monitoreo continuo y mejora para rendimiento sostenido"
+    },
+    "technologies": ["TensorFlow", "PyTorch", "OpenAI GPT", "Hugging Face", "Scikit-learn", "Keras", "LangChain", "Bases de Datos Vectoriales", "MLOps", "Visión por Computadora", "NLP", "Aprendizaje Profundo"]
+  },
+  "SaaSDevelopmentPage": {
+    "meta": {
+      "title": "Servicios de Desarrollo SaaS | ProSoft Agency",
+      "description": "Construye plataformas Software-as-a-Service escalables con gestión de suscripciones, multi-tenencia y características empresariales. Desarrolladores SaaS expertos para negocios de software rentables.",
+      "keywords": "desarrollo SaaS, software como servicio, gestión de suscripciones, aplicaciones multi-inquilino, software en la nube, desarrollo de plataforma SaaS"
+    },
+    "hero": {
+      "badge": "Servicios de Desarrollo SaaS",
+      "title": "Construye Plataformas SaaS Rentables que Escalan",
+      "description": "Transforma tu idea de software en un negocio SaaS próspero. Construimos plataformas escalables multi-inquilino con gestión de suscripciones, seguridad empresarial y la infraestructura necesaria para servir a miles de clientes globalmente."
+    },
+    "features": {
+      "title": "Soluciones Completas de Desarrollo SaaS",
+      "description": "Desde MVP hasta plataformas SaaS de escala empresarial, proporcionamos servicios de desarrollo de extremo a extremo que manejan los desafíos técnicos complejos de construir negocios de software exitosos."
+    },
+    "featuresData": {
+      "feature1Title": "Arquitectura Multi-Inquilino",
+      "feature1Description": "Arquitectura escalable que sirve a múltiples clientes desde una sola instancia de aplicación mientras mantiene el aislamiento de datos y la seguridad.",
+      "feature2Title": "Gestión de Usuarios y Autenticación",
+      "feature2Description": "Sistema integral de gestión de usuarios con control de acceso basado en roles, integración SSO y características de seguridad de nivel empresarial.",
+      "feature3Title": "Suscripción y Facturación",
+      "feature3Description": "Gestión automatizada de suscripciones con múltiples niveles de precios, procesamiento de pagos, facturación y análisis de ingresos.",
+      "feature4Title": "Infraestructura Nativa en la Nube",
+      "feature4Description": "Construido para la nube con escalado automático, alta disponibilidad y distribución global para servir a clientes en todo el mundo.",
+      "feature5Title": "Análisis e Informes",
+      "feature5Description": "Panel de análisis integrado con métricas de uso, insights de clientes e inteligencia empresarial para decisiones basadas en datos.",
+      "feature6Title": "Seguridad Empresarial",
+      "feature6Description": "Seguridad compatible con SOC 2 con cifrado de datos, registros de auditoría, informes de cumplimiento y protección de nivel empresarial."
+    },
+    "pricingModels": {
+      "title": "Modelos de Negocio SaaS Flexibles",
+      "description": "Implementamos la estrategia de precios correcta para tu plataforma SaaS, desde modelos freemium hasta soluciones empresariales que maximizan los ingresos y el crecimiento."
+    },
+    "pricingModelsData": {
+      "freemium": {
+        "title": "Modelo Freemium",
+        "description": "Atrae usuarios con nivel gratuito, convierte a planes pagados",
+        "feature1": "Nivel gratuito con limitaciones",
+        "feature2": "Actualizaciones de características premium",
+        "feature3": "Conversión basada en uso",
+        "feature4": "Potencial de crecimiento viral"
+      },
+      "tiered": {
+        "title": "Suscripción por Niveles",
+        "description": "Múltiples niveles de precios para diferentes segmentos de clientes",
+        "feature1": "Niveles Básico, Pro, Empresarial",
+        "feature2": "Diferenciación de características",
+        "feature3": "Precios escalables",
+        "feature4": "Ruta de actualización clara"
+      },
+      "usage": {
+        "title": "Precios Basados en Uso",
+        "description": "Modelo paga-según-creces basado en uso real",
+        "feature1": "Facturación medida",
+        "feature2": "Escalado automático",
+        "feature3": "Modelo de precios justo",
+        "feature4": "Costos predecibles"
+      },
+      "enterprise": {
+        "title": "Soluciones Empresariales",
+        "description": "Precios personalizados para grandes organizaciones",
+        "feature1": "Contratos personalizados",
+        "feature2": "Descuentos por volumen",
+        "feature3": "Soporte dedicado",
+        "feature4": "Características avanzadas"
+      }
+    },
+    "benefits": {
+      "title": "¿Por Qué Elegir SaaS para Tu Negocio de Software?",
+      "description": "SaaS ofrece la forma más escalable y rentable de entregar soluciones de software. Con ingresos recurrentes, alcance global y actualizaciones continuas, las plataformas SaaS proporcionan crecimiento sostenible para tu negocio."
+    },
+    "benefitsData": {
+      "benefit1": "Modelo de ingresos recurrentes para ingresos predecibles",
+      "benefit2": "Alcance global con entrega basada en la nube",
+      "benefit3": "Actualizaciones automáticas y despliegues de características",
+      "benefit4": "Menores costos de adquisición de clientes con el tiempo",
+      "benefit5": "Infraestructura escalable que crece con la demanda",
+      "benefit6": "Análisis e insights de clientes integrales",
+      "benefit7": "Gastos generales de soporte reducidos con características de autoservicio",
+      "benefit8": "Seguridad y cumplimiento de nivel empresarial",
+      "benefit9": "Integración de soporte al cliente multicanal",
+      "benefit10": "Garantizar 99.9% de tiempo de actividad con infraestructura nativa en la nube"
+    },
+    "process": {
+      "title": "Hoja de Ruta del Desarrollo SaaS"
+    },
+    "processData": {
+      "step1Title": "Investigación de Mercado y Validación",
+      "step1Description": "Valida tu idea SaaS con análisis del mercado objetivo",
+      "step2Title": "Desarrollo MVP",
+      "step2Description": "Construye un producto mínimo viable para probar características principales",
+      "step3Title": "Sistema de Suscripción",
+      "step3Description": "Implementa facturación, pagos y gestión de usuarios",
+      "step4Title": "Escalar y Optimizar",
+      "step4Description": "Agrega características empresariales y optimiza para el crecimiento"
+    }
+  },
+  "ServicesPage": {
+    "meta": {
+      "title": "Servicios de Desarrollo de Software Profesional | ProSoft Agency",
+      "description": "Servicios integrales de desarrollo de software incluyendo desarrollo web, aplicaciones móviles, soluciones cloud, integración IA y transformación digital. Equipo experto entregando soluciones escalables.",
+      "keywords": "desarrollo de software, desarrollo web, aplicaciones móviles, servicios cloud, desarrollo IA, transformación digital, software personalizado, soluciones empresariales"
+    },
+    "badge": "Nuestros Servicios",
+    "title": "Servicios de Desarrollo de Software Profesional",
+    "subtitle": "Transforma tu negocio con nuestra suite integral de servicios de desarrollo. Desde aplicaciones web y móviles hasta integración IA y soluciones cloud, entregamos soluciones de software escalables, seguras e innovadoras.",
+    "highlights": "Equipo Experto, Historial Comprobado, Soluciones Escalables, Soporte 24/7, Desarrollo Ágil",
+    "learnMore": "Saber Más",
+    "sections": {
+      "services": {
+        "title": "Nuestro Portfolio de Servicios Completo",
+        "description": "Explora nuestra gama completa de servicios de desarrollo profesional diseñados para acelerar tu transformación digital y el crecimiento empresarial."
+      },
+      "servicesData": {
+        "web-development": {
+          "title": "Desarrollo Web",
+          "description": "Aplicaciones web y sitios web personalizados construidos con tecnologías modernas para rendimiento óptimo y experiencia de usuario excepcional.",
+          "features": "React & Next.js, Diseño Responsivo, Optimizado SEO, Enfocado en Rendimiento"
+        },
+        "mobile-development": {
+          "title": "Desarrollo Móvil",
+          "description": "Aplicaciones móviles nativas y multiplataforma para iOS y Android con experiencias de usuario fluidas.",
+          "features": "iOS & Android, Multiplataforma, Rendimiento Nativo, Optimización App Store"
+        },
+        "ecommerce-development": {
+          "title": "Desarrollo E-commerce",
+          "description": "Soluciones e-commerce completas con procesamiento de pagos seguro y sistemas de gestión de inventario.",
+          "features": "Integración de Pagos, Gestión de Inventario, Soporte Multi-vendedor, Dashboard de Analytics"
+        },
+        "cloud-services": {
+          "title": "Servicios Cloud",
+          "description": "Infraestructura cloud escalable y servicios de migración para mejorar el rendimiento y la eficiencia de costos.",
+          "features": "AWS & Azure, Migración Cloud, Infraestructura como Código, Auto Scaling"
+        },
+        "seo-services": {
+          "title": "Servicios SEO",
+          "description": "Estrategias SEO integrales para mejorar tu visibilidad online y impulsar el crecimiento del tráfico orgánico.",
+          "features": "SEO Técnico, Optimización de Contenido, Link Building, Analytics & Reporting"
+        },
+        "design-services": {
+          "title": "Servicios de Diseño",
+          "description": "Soluciones de diseño centradas en el usuario incluyendo diseño UI/UX y desarrollo de identidad de marca.",
+          "features": "Diseño UI/UX, Identidad de Marca, Prototipado, Investigación de Usuario"
+        },
+        "automation": {
+          "title": "Automatización Empresarial",
+          "description": "Soluciones de automatización inteligentes para optimizar procesos empresariales y aumentar la eficiencia operacional.",
+          "features": "Automatización de Procesos, Optimización de Workflow, Soluciones de Integración, Implementación RPA"
+        },
+        "ai-development": {
+          "title": "Desarrollo IA",
+          "description": "Soluciones IA personalizadas e integración de machine learning para mejorar la inteligencia empresarial y automatización.",
+          "features": "Machine Learning, Procesamiento de Lenguaje Natural, Visión por Computadora, Integración IA"
+        },
+        "saas-development": {
+          "title": "Desarrollo SaaS",
+          "description": "Plataformas Software-as-a-Service escalables con arquitectura multi-tenant y gestión de suscripciones.",
+          "features": "Arquitectura Multi-tenant, Gestión de Suscripciones, Desarrollo API, Infraestructura Escalable"
+        }
+      },
+      "cta": {
+        "title": "¿Listo para Transformar tu Negocio?",
+        "description": "Discutamos los requisitos de tu proyecto y creemos una solución personalizada que impulse tu negocio hacia adelante.",
+        "primaryButton": "Iniciar tu Proyecto",
+        "secondaryButton": "Ver Portfolio"
+      }
+    }
   }
 }
